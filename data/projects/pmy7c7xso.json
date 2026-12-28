@@ -1,0 +1,3321 @@
+{
+ "address": "Rotterdam",
+ "budget": {
+  "calc": {
+   "pm": "",
+   "sub": ""
+  },
+  "lines": [],
+  "mw": []
+ },
+ "client": "",
+ "cover": "",
+ "design": {
+  "links": [],
+  "notes": "",
+  "steps": {
+   "2D plan from photos": true,
+   "Moodboard & materials": true,
+   "Photos of the place": true
+  }
+ },
+ "docs": [],
+ "expenses": [],
+ "kind": "Renovation",
+ "log": [],
+ "name": "Serdar place",
+ "next": "",
+ "notes": "",
+ "photos": [],
+ "plan": [],
+ "scope": "",
+ "status": "Lead",
+ "studio": {
+  "hfloor": 0,
+  "house": {
+   "at": "2026-12-28",
+   "bldg": {
+    "type": "none"
+   },
+   "fase": "SO · schetsontwerp",
+   "floors": [
+    {
+     "area": 65.21,
+     "facade": {
+      "E": "none",
+      "N": "none",
+      "S": "none",
+      "W": "none"
+     },
+     "fixed": [],
+     "furn": [
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         3240,
+         4505
+        ],
+        [
+         1927,
+         3725
+        ],
+        [
+         2207,
+         3254
+        ],
+        [
+         3520,
+         4033
+        ]
+       ]
+      },
+      {
+       "kind": "table",
+       "label": "table",
+       "pts": [
+        [
+         6503,
+         5321
+        ],
+        [
+         7517,
+         4886
+        ],
+        [
+         7954,
+         5906
+        ],
+        [
+         6939,
+         6341
+        ]
+       ]
+      },
+      {
+       "kind": "tv",
+       "label": "TV",
+       "pts": [
+        [
+         3653,
+         7530
+        ],
+        [
+         4308,
+         6427
+        ],
+        [
+         4394,
+         6478
+        ],
+        [
+         3739,
+         7581
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         7741,
+         6196
+        ],
+        [
+         7295,
+         6387
+        ],
+        [
+         7090,
+         5907
+        ],
+        [
+         7536,
+         5716
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         3438,
+         7637
+        ],
+        [
+         4246,
+         6276
+        ],
+        [
+         4655,
+         6519
+        ],
+        [
+         3847,
+         7880
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         6648,
+         6126
+        ],
+        [
+         6458,
+         5679
+        ],
+        [
+         6937,
+         5474
+        ],
+        [
+         7128,
+         5921
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         5451,
+         9399
+        ],
+        [
+         4554,
+         9399
+        ],
+        [
+         4554,
+         8964
+        ],
+        [
+         5451,
+         8964
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         0,
+         7136
+        ],
+        [
+         839,
+         5722
+        ],
+        [
+         1255,
+         5969
+        ],
+        [
+         416,
+         7383
+        ]
+       ]
+      },
+      {
+       "kind": "wc",
+       "label": "toilet",
+       "pts": [
+        [
+         3585,
+         6958
+        ],
+        [
+         3209,
+         6735
+        ],
+        [
+         3616,
+         6049
+        ],
+        [
+         3992,
+         6272
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         3747,
+         509
+        ],
+        [
+         4019,
+         13
+        ],
+        [
+         4418,
+         232
+        ],
+        [
+         4146,
+         728
+        ]
+       ]
+      },
+      {
+       "kind": "kitchen",
+       "label": "oven",
+       "pts": [
+        [
+         1809,
+         5761
+        ],
+        [
+         2372,
+         6082
+        ],
+        [
+         2102,
+         6555
+        ],
+        [
+         1540,
+         6234
+        ]
+       ]
+      },
+      {
+       "kind": "bed",
+       "label": "bed",
+       "pts": [
+        [
+         2706,
+         2403
+        ],
+        [
+         3455,
+         1040
+        ],
+        [
+         5378,
+         2096
+        ],
+        [
+         4629,
+         3459
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         35,
+         7076
+        ],
+        [
+         796,
+         5794
+        ],
+        [
+         1403,
+         6154
+        ],
+        [
+         642,
+         7436
+        ]
+       ]
+      },
+      {
+       "kind": "table",
+       "label": "table",
+       "pts": [
+        [
+         7237,
+         8357
+        ],
+        [
+         6470,
+         7868
+        ],
+        [
+         6861,
+         7255
+        ],
+        [
+         7628,
+         7743
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         2366,
+         6105
+        ],
+        [
+         3014,
+         6496
+        ],
+        [
+         2732,
+         6962
+        ],
+        [
+         2085,
+         6571
+        ]
+       ]
+      },
+      {
+       "kind": "bath",
+       "label": "bath",
+       "pts": [
+        [
+         1120,
+         5249
+        ],
+        [
+         1959,
+         3763
+        ],
+        [
+         2600,
+         4125
+        ],
+        [
+         1760,
+         5610
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         1120,
+         5249
+        ],
+        [
+         2512,
+         6075
+        ],
+        [
+         2251,
+         6515
+        ],
+        [
+         858,
+         5689
+        ]
+       ]
+      },
+      {
+       "kind": "table",
+       "label": "table",
+       "pts": [
+        [
+         2353,
+         3046
+        ],
+        [
+         2700,
+         2415
+        ],
+        [
+         3024,
+         2593
+        ],
+        [
+         2678,
+         3224
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         2762,
+         7230
+        ],
+        [
+         3150,
+         7407
+        ],
+        [
+         2953,
+         7838
+        ],
+        [
+         2566,
+         7661
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         954,
+         8231
+        ],
+        [
+         1749,
+         8250
+        ],
+        [
+         1743,
+         8509
+        ],
+        [
+         948,
+         8490
+        ]
+       ]
+      },
+      {
+       "kind": "basin",
+       "label": "sink",
+       "pts": [
+        [
+         2602,
+         4126
+        ],
+        [
+         3088,
+         4415
+        ],
+        [
+         2865,
+         4790
+        ],
+        [
+         2379,
+         4501
+        ]
+       ]
+      },
+      {
+       "kind": "washer",
+       "label": "washer",
+       "pts": [
+        [
+         3053,
+         6351
+        ],
+        [
+         2554,
+         6067
+        ],
+        [
+         2865,
+         5523
+        ],
+        [
+         3363,
+         5807
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         1120,
+         5249
+        ],
+        [
+         1859,
+         5687
+        ],
+        [
+         1550,
+         6209
+        ],
+        [
+         810,
+         5770
+        ]
+       ]
+      }
+     ],
+     "gaps": [
+      "Toilet: the scan saw a toilet beside the duct shaft and a short piece of wall, so a separate WC is likely. The wall behind the TV cabinet (1.20 m) is assumed.",
+      "Office / bedroom: two gaps lead to the living room, 0.83 m at the narrow end and 0.73 m at the outside wall. Check which one is the door and whether the other is closed."
+     ],
+     "h": "2636",
+     "hMax": 3030,
+     "hMin": 2370,
+     "how": "Measured with LiDAR (Apple RoomPlan): walls, doors and windows come straight from the scan.",
+     "idoors": [
+      {
+       "at": "21",
+       "side": "a",
+       "swing": "left",
+       "w": "877",
+       "wall": "2"
+      },
+      {
+       "at": "31",
+       "side": "a",
+       "swing": "left",
+       "w": "833",
+       "wall": "20"
+      }
+     ],
+     "iwins": [
+      {
+       "at": "638",
+       "hh": "1319",
+       "sill": "1009",
+       "w": "969",
+       "wall": "0"
+      }
+     ],
+     "l": "9399",
+     "level": "0",
+     "measure": [],
+     "name": "Ground floor",
+     "open": [],
+     "outline": [
+      [
+       9002,
+       9399
+      ],
+      [
+       2111,
+       9399
+      ],
+      [
+       323,
+       9399
+      ],
+      [
+       371,
+       8217
+      ],
+      [
+       2131,
+       8260
+      ],
+      [
+       0,
+       7136
+      ],
+      [
+       1120,
+       5249
+      ],
+      [
+       1967,
+       3749
+      ],
+      [
+       4027,
+       0
+      ],
+      [
+       6384,
+       1400
+      ],
+      [
+       9824,
+       3442
+      ],
+      [
+       9258,
+       4396
+      ],
+      [
+       9665,
+       4389
+      ],
+      [
+       9749,
+       9005
+      ]
+     ],
+     "photos": [],
+     "rooms": [
+      {
+       "d": "",
+       "name": "Living room",
+       "pt": true,
+       "use": "living",
+       "w": "",
+       "x": "6221",
+       "y": "7911"
+      },
+      {
+       "d": "",
+       "name": "Bedroom",
+       "pt": true,
+       "use": "bedroom",
+       "w": "",
+       "x": "4142",
+       "y": "2630"
+      },
+      {
+       "d": "",
+       "name": "Kitchen",
+       "pt": true,
+       "use": "kitchen",
+       "w": "",
+       "x": "1777",
+       "y": "7050"
+      },
+      {
+       "d": "",
+       "name": "Bathroom",
+       "pt": true,
+       "use": "bathroom",
+       "w": "",
+       "x": "2614",
+       "y": "5202"
+      },
+      {
+       "d": "",
+       "name": "Toilet",
+       "pt": true,
+       "use": "toilet",
+       "w": "",
+       "x": "3800",
+       "y": "6250"
+      },
+      {
+       "d": "",
+       "name": "Office / bedroom",
+       "pt": true,
+       "use": "office",
+       "w": "",
+       "x": "6890",
+       "y": "3510"
+      },
+      {
+       "d": "",
+       "name": "Hall",
+       "pt": true,
+       "use": "hall",
+       "w": "",
+       "x": "890",
+       "y": "8870"
+      }
+     ],
+     "roomsMade": true,
+     "src": "scan",
+     "w": "9824",
+     "walls": [
+      {
+       "face": {
+        "nx": 0.9998344652681967,
+        "ny": -0.018194561326370998
+       },
+       "h": 2370,
+       "kind": "outer",
+       "x1": 9830,
+       "x2": 9914,
+       "y1": 4386,
+       "y2": 9002
+      },
+      {
+       "h": 2636,
+       "kind": "inner",
+       "x1": 5301,
+       "x2": 8529,
+       "y1": 5835,
+       "y2": 4453
+      },
+      {
+       "face": {
+        "nx": -0.9991764674208536,
+        "ny": -0.04057569410846106
+       },
+       "h": 2636,
+       "kind": "party",
+       "x1": 223,
+       "x2": 271,
+       "y1": 9395,
+       "y2": 8213
+      },
+      {
+       "h": 2636,
+       "kind": "inner",
+       "x1": 2746,
+       "x2": 3581,
+       "y1": 7095,
+       "y2": 7591
+      },
+      {
+       "h": 2636,
+       "kind": "inner",
+       "x1": 3581,
+       "x2": 3859,
+       "y1": 7591,
+       "y2": 7121
+      },
+      {
+       "face": {
+        "nx": -0.4665331616761739,
+        "ny": 0.8845037077686181
+       },
+       "h": 2636,
+       "kind": "party",
+       "x1": 2084,
+       "x2": -47,
+       "y1": 8348,
+       "y2": 7224
+      },
+      {
+       "face": {
+        "nx": -0.024424529600667672,
+        "ny": 0.9997016766784909
+       },
+       "h": 2741,
+       "kind": "party",
+       "x1": 369,
+       "x2": 2129,
+       "y1": 8317,
+       "y2": 8360
+      },
+      {
+       "face": {
+        "nx": 0.46652707576903196,
+        "ny": 0.8845069177651443
+       },
+       "h": 2636,
+       "kind": "party",
+       "x1": 9796,
+       "x2": 9049,
+       "y1": 9093,
+       "y2": 9487
+      },
+      {
+       "h": 2636,
+       "kind": "inner",
+       "x1": 4518,
+       "x2": 4206,
+       "y1": 6124,
+       "y2": 5939
+      },
+      {
+       "face": {
+        "nx": -0.017196473975332124,
+        "ny": -0.9998521297085964
+       },
+       "h": 2370,
+       "kind": "party",
+       "x1": 9256,
+       "x2": 9663,
+       "y1": 4296,
+       "y2": 4289
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": 1
+       },
+       "h": 2636,
+       "kind": "party",
+       "x1": 2111,
+       "x2": 323,
+       "y1": 9499,
+       "y2": 9499
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": 1
+       },
+       "h": 2636,
+       "kind": "party",
+       "x1": 9002,
+       "x2": 2111,
+       "y1": 9499,
+       "y2": 9499
+      },
+      {
+       "face": {
+        "nx": -0.8599360050329913,
+        "ny": -0.5104018683820616
+       },
+       "h": 2636,
+       "kind": "party",
+       "x1": -86,
+       "x2": 1034,
+       "y1": 7085,
+       "y2": 5198
+      },
+      {
+       "h": 3030,
+       "kind": "inner",
+       "x1": 3601,
+       "x2": 1967,
+       "y1": 4719,
+       "y2": 3749
+      },
+      {
+       "face": {
+        "nx": -0.8707681876323895,
+        "ny": -0.49169376994975594
+       },
+       "h": 2741,
+       "kind": "party",
+       "x1": 1033,
+       "x2": 1880,
+       "y1": 5200,
+       "y2": 3700
+      },
+      {
+       "h": 2741,
+       "kind": "inner",
+       "x1": 3162,
+       "x2": 6385,
+       "y1": 6413,
+       "y2": 1400
+      },
+      {
+       "h": 2741,
+       "kind": "inner",
+       "x1": 1120,
+       "x2": 3162,
+       "y1": 5249,
+       "y2": 6413
+      },
+      {
+       "h": 2741,
+       "kind": "inner",
+       "x1": 3029,
+       "x2": 3162,
+       "y1": 6628,
+       "y2": 6413
+      },
+      {
+       "h": 2636,
+       "kind": "inner",
+       "x1": 2746,
+       "x2": 3029,
+       "y1": 7095,
+       "y2": 6628
+      },
+      {
+       "h": 2636,
+       "kind": "inner",
+       "x1": 3859,
+       "x2": 3029,
+       "y1": 7121,
+       "y2": 6628
+      },
+      {
+       "h": 2636,
+       "kind": "inner",
+       "x1": 2111,
+       "x2": 2131,
+       "y1": 9399,
+       "y2": 8260
+      },
+      {
+       "face": {
+        "nx": 0.5106820224780787,
+        "ny": -0.8597696621291654
+       },
+       "h": 2741,
+       "kind": "party",
+       "x1": 4078,
+       "x2": 6435,
+       "y1": -86,
+       "y2": 1314
+      },
+      {
+       "face": {
+        "nx": -0.8764083298673281,
+        "ny": -0.4815687275344614
+       },
+       "h": 3030,
+       "kind": "party",
+       "x1": 1879,
+       "x2": 3939,
+       "y1": 3701,
+       "y2": -48
+      },
+      {
+       "face": {
+        "nx": 0.5104463421485241,
+        "ny": -0.8599096067536353
+       },
+       "kind": "party",
+       "src": "told",
+       "x1": 6435,
+       "x2": 9875,
+       "y1": 1314,
+       "y2": 3356
+      },
+      {
+       "face": {
+        "nx": 0.8600278338296984,
+        "ny": 0.5102471215383745
+       },
+       "kind": "party",
+       "src": "assumed",
+       "x1": 9910,
+       "x2": 9344,
+       "y1": 3493,
+       "y2": 4447
+      },
+      {
+       "kind": "inner",
+       "src": "assumed",
+       "x1": 3859,
+       "x2": 4518,
+       "y1": 7121,
+       "y2": 6124
+      }
+     ]
+    }
+   ],
+   "measured": true,
+   "notes": [
+    "Survey by LiDAR scan (Apple RoomPlan); control measurements still to do.",
+    "Walls with a dashed edge were not measured: verify on site.",
+    "Wall thicknesses assumed; load-bearing walls to be confirmed."
+   ],
+   "projno": "",
+   "sheet": "tech",
+   "source": "scan"
+  },
+  "look": "wood",
+  "mini": true,
+  "reading": {
+   "at": "2026-12-28",
+   "building": "",
+   "photos": []
+  },
+  "rooms": [
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [],
+    "elec": [
+     {
+      "grp": "1",
+      "id": "v70s8d",
+      "note": "Above the table",
+      "type": "light",
+      "x": "6335",
+      "y": "1485",
+      "z": "0"
+     },
+     {
+      "grp": "1",
+      "id": "37ly6l",
+      "note": "",
+      "type": "light",
+      "x": "4785",
+      "y": "2835",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "md12y8",
+      "note": "",
+      "type": "switch",
+      "x": "738",
+      "y": "4388",
+      "z": "1050"
+     },
+     {
+      "grp": "1",
+      "id": "i1hq54",
+      "note": "Next to the sofa",
+      "type": "double",
+      "x": "5888",
+      "y": "4488",
+      "z": "300"
+     },
+     {
+      "grp": "1",
+      "id": "srvhle",
+      "note": "",
+      "type": "double",
+      "x": "438",
+      "y": "2163",
+      "z": "300"
+     },
+     {
+      "grp": "1",
+      "id": "v18qny",
+      "note": "",
+      "type": "double",
+      "x": "7338",
+      "y": "13",
+      "z": "300"
+     },
+     {
+      "grp": "1",
+      "id": "4yf81u",
+      "note": "",
+      "type": "double",
+      "x": "3763",
+      "y": "688",
+      "z": "300"
+     },
+     {
+      "grp": "1",
+      "id": "3lz8wy",
+      "note": "",
+      "type": "double",
+      "x": "2688",
+      "y": "4438",
+      "z": "300"
+     },
+     {
+      "grp": "",
+      "id": "nmmf5c",
+      "note": "",
+      "type": "thermo",
+      "x": "763",
+      "y": "2388",
+      "z": "1500"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 23.9 m². This room is not a true rectangle, so it is drawn as a straight 6100 × 4660 mm box; part of that box lies outside the room. Check the floor plan before placing furniture. No door was captured by the scan: check on site.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "1441",
+      "h": "",
+      "kind": "table",
+      "label": "table",
+      "w": "1437",
+      "x": "2999",
+      "y": "158"
+     },
+     {
+      "d": "1141",
+      "h": "",
+      "kind": "tv",
+      "label": "TV",
+      "w": "765",
+      "x": "99",
+      "y": "1625"
+     },
+     {
+      "d": "665",
+      "h": "",
+      "kind": "chair",
+      "label": "chair",
+      "w": "644",
+      "x": "3572",
+      "y": "988"
+     },
+     {
+      "d": "1594",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "1124",
+      "x": "0",
+      "y": "1472"
+     },
+     {
+      "d": "645",
+      "h": "",
+      "kind": "chair",
+      "label": "chair",
+      "w": "664",
+      "x": "2945",
+      "y": "732"
+     },
+     {
+      "d": "456",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "907",
+      "x": "956",
+      "y": "4167"
+     },
+     {
+      "d": "1110",
+      "h": "",
+      "kind": "table",
+      "label": "table",
+      "w": "1161",
+      "x": "2907",
+      "y": "2511"
+     }
+    ],
+    "fxDone": true,
+    "h": "2640",
+    "heat": "Radiators",
+    "heatW": "1850",
+    "hv": [
+     {
+      "a": 90,
+      "b": 1,
+      "id": "asid25",
+      "type": "radiator",
+      "w": "2100",
+      "x": "7285",
+      "y": "1050"
+     },
+     {
+      "a": 90,
+      "id": "ly1o9b",
+      "type": "grille",
+      "w": "969",
+      "x": "7359",
+      "y": "643"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 2,
+      "brand": "Bolia",
+      "d": "920",
+      "h": "780",
+      "id": "1pl1js",
+      "kind": "sofa",
+      "label": "Sofa",
+      "price": "1644",
+      "product": "Scandinavia 3-seater, Nantes Sand",
+      "qty": "1",
+      "shop": "Bolia",
+      "size": "236 × 92 × 78 cm",
+      "url": "https://www.bolia.com/nl-nl/producten/01-402-03_00452/",
+      "ver": true,
+      "w": "2360",
+      "x": "3600",
+      "y": "3555"
+     },
+     {
+      "b": 2,
+      "brand": "New Works",
+      "d": "600",
+      "g": "1pl1js",
+      "h": "270",
+      "id": "hj319s",
+      "kind": "table",
+      "label": "Coffee table",
+      "price": "567.9",
+      "product": "Mass High coffee table, walnut",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "103 × 60 × 27 cm",
+      "url": "https://www.nordicnest.nl/merken/new-works/mass-high-salontafel-103x60x27-cm/?variantId=578580-01",
+      "ver": true,
+      "w": "1030",
+      "x": "4265",
+      "y": "2575"
+     },
+     {
+      "b": 2,
+      "brand": "Scandi Living",
+      "d": "1700",
+      "g": "1pl1js",
+      "h": "10",
+      "id": "u9swqi",
+      "kind": "rug",
+      "label": "Rug",
+      "price": "461",
+      "product": "Lea wool rug, natural white",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "170 × 240 cm",
+      "url": "https://www.nordicnest.nl/merken/scandi-living/lea-wollen-vloerkleed-natuurwit/?variantId=36346-02",
+      "ver": true,
+      "w": "2400",
+      "x": "3580",
+      "y": "2105"
+     },
+     {
+      "b": 1,
+      "brand": "Ethnicraft",
+      "d": "1800",
+      "h": "760",
+      "id": "d530as",
+      "kind": "table",
+      "label": "Dining table",
+      "price": "1599",
+      "product": "Bok dining table, dark teak",
+      "qty": "1",
+      "shop": "MisterDesign",
+      "size": "180 × 90 × 76 cm",
+      "url": "https://www.misterdesign.nl/ethnicraft-bok-eettafel-teak.html",
+      "ver": true,
+      "w": "900",
+      "x": "5900",
+      "y": "600"
+     },
+     {
+      "b": 3,
+      "brand": "&Tradition",
+      "d": "530",
+      "g": "d530as",
+      "h": "760",
+      "id": "thq0h4",
+      "kind": "chair",
+      "label": "Chair",
+      "price": "263.2",
+      "product": "Pavilion AV1 chair, lacquered walnut",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "53 × 50 × 76 cm",
+      "url": "https://www.nordicnest.nl/merken/tradition/kopia-d532360b-single/?variantId=31203-03",
+      "ver": true,
+      "w": "500",
+      "x": "5570",
+      "y": "635"
+     },
+     {
+      "b": 1,
+      "brand": "&Tradition",
+      "d": "530",
+      "g": "d530as",
+      "h": "760",
+      "id": "eqjl99",
+      "kind": "chair",
+      "label": "Chair",
+      "price": "263.2",
+      "product": "Pavilion AV1 chair, lacquered walnut",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "53 × 50 × 76 cm",
+      "url": "https://www.nordicnest.nl/merken/tradition/kopia-d532360b-single/?variantId=31203-03",
+      "ver": true,
+      "w": "500",
+      "x": "6630",
+      "y": "635"
+     },
+     {
+      "b": 3,
+      "brand": "&Tradition",
+      "d": "530",
+      "g": "d530as",
+      "h": "760",
+      "id": "7ve53b",
+      "kind": "chair",
+      "label": "Chair",
+      "price": "263.2",
+      "product": "Pavilion AV1 chair, lacquered walnut",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "53 × 50 × 76 cm",
+      "url": "https://www.nordicnest.nl/merken/tradition/kopia-d532360b-single/?variantId=31203-03",
+      "ver": true,
+      "w": "500",
+      "x": "5570",
+      "y": "1235"
+     },
+     {
+      "b": 1,
+      "brand": "&Tradition",
+      "d": "530",
+      "g": "d530as",
+      "h": "760",
+      "id": "rlcuee",
+      "kind": "chair",
+      "label": "Chair",
+      "price": "263.2",
+      "product": "Pavilion AV1 chair, lacquered walnut",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "53 × 50 × 76 cm",
+      "url": "https://www.nordicnest.nl/merken/tradition/kopia-d532360b-single/?variantId=31203-03",
+      "ver": true,
+      "w": "500",
+      "x": "6630",
+      "y": "1235"
+     },
+     {
+      "b": 3,
+      "brand": "&Tradition",
+      "d": "530",
+      "g": "d530as",
+      "h": "760",
+      "id": "w69d28",
+      "kind": "chair",
+      "label": "Chair",
+      "price": "263.2",
+      "product": "Pavilion AV1 chair, lacquered walnut",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "53 × 50 × 76 cm",
+      "url": "https://www.nordicnest.nl/merken/tradition/kopia-d532360b-single/?variantId=31203-03",
+      "ver": true,
+      "w": "500",
+      "x": "5570",
+      "y": "1835"
+     },
+     {
+      "b": 1,
+      "brand": "&Tradition",
+      "d": "530",
+      "g": "d530as",
+      "h": "760",
+      "id": "1iuqw3",
+      "kind": "chair",
+      "label": "Chair",
+      "price": "263.2",
+      "product": "Pavilion AV1 chair, lacquered walnut",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "53 × 50 × 76 cm",
+      "url": "https://www.nordicnest.nl/merken/tradition/kopia-d532360b-single/?variantId=31203-03",
+      "ver": true,
+      "w": "500",
+      "x": "6630",
+      "y": "1835"
+     },
+     {
+      "b": 0,
+      "brand": "1898",
+      "d": "700",
+      "h": "860",
+      "id": "4z4jmr",
+      "kind": "chair",
+      "label": "Armchair",
+      "price": "818",
+      "product": "Loholm swivel armchair, Bern Beige",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "65 × 70 × 86 cm",
+      "url": "https://www.nordicnest.nl/merken/1898/loholm-fauteuil-met-draaifunctie/?variantId=655992-01",
+      "ver": true,
+      "w": "650",
+      "x": "4400",
+      "y": "700"
+     },
+     {
+      "b": 2,
+      "brand": "Northern",
+      "d": "150",
+      "h": "1170",
+      "id": "kcu7xz",
+      "kind": "lamp",
+      "label": "Floor lamp",
+      "price": "250",
+      "product": "Snowball floor lamp, brass",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "15 × 15 × 117 cm",
+      "url": "https://www.nordicnest.nl/merken/northern-lighting/snowball-vloerlamp-117-cm/?variantId=582207-01",
+      "ver": true,
+      "w": "150",
+      "x": "7200",
+      "y": "4075"
+     },
+     {
+      "b": 1,
+      "brand": "",
+      "d": "400",
+      "h": "1690",
+      "id": "hd0fmb",
+      "kind": "plant",
+      "label": "Olive tree",
+      "price": "149.95",
+      "product": "Artificial olive tree, 169 cm",
+      "qty": "1",
+      "shop": "Green Bubble",
+      "size": "169 cm high, without a decorative pot",
+      "url": "https://green-bubble.com/products/kunst-olijfboom-169cm",
+      "ver": true,
+      "w": "400",
+      "x": "6935",
+      "y": "200"
+     }
+    ],
+    "l": "4660",
+    "leftOut": [
+     "Low TV cabinet"
+    ],
+    "materials": [
+     {
+      "name": "Wall paint, soft white, washable matt",
+      "where": "walls and ceiling"
+     },
+     {
+      "name": "Smoked oak boards",
+      "where": "floor"
+     },
+     {
+      "name": "Oat linen",
+      "where": "sofa and curtains"
+     },
+     {
+      "name": "Walnut",
+      "where": "tables and shelves"
+     },
+     {
+      "name": "Sand wool",
+      "where": "rug"
+     },
+     {
+      "name": "Brushed brass",
+      "where": "lamps and handles"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 5,
+    "name": "Living room",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#efe9df",
+      "name": "Soft white"
+     },
+     {
+      "hex": "#b18d66",
+      "name": "Smoked oak boards"
+     },
+     {
+      "hex": "#7d5638",
+      "name": "Walnut"
+     },
+     {
+      "hex": "#d9ccb6",
+      "name": "Oat linen"
+     },
+     {
+      "hex": "#855d3e",
+      "name": "Walnut fronts"
+     },
+     {
+      "hex": "#9a5a3c",
+      "name": "Rust"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "Ground floor|Living room",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 23.9 m². This room is not a true rectangle, so it is drawn as a straight 6100 × 4660 mm box; part of that box lies outside the room. Check the floor plan before placing furniture. No door was captured by the scan: check on site.",
+    "turn": 0,
+    "use": "living",
+    "v3e": false,
+    "v3p": false,
+    "w": "6100",
+    "windows": [
+     {
+      "at": "299",
+      "hh": "1319",
+      "sill": "1009",
+      "w": "969",
+      "wall": "E"
+     }
+    ],
+    "wkind": {
+     "E": "facade",
+     "N": "inner",
+     "S": "party",
+     "W": "inner"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [],
+    "elec": [
+     {
+      "grp": "2",
+      "id": "4vxngv",
+      "note": "",
+      "type": "light",
+      "x": "1285",
+      "y": "1985",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "touwwi",
+      "note": "",
+      "type": "switch",
+      "x": "2513",
+      "y": "2038",
+      "z": "1050"
+     },
+     {
+      "grp": "2",
+      "id": "6ridp3",
+      "note": "Bedside",
+      "type": "double",
+      "x": "63",
+      "y": "2938",
+      "z": "500"
+     },
+     {
+      "grp": "2",
+      "id": "vnkrx4",
+      "note": "Bedside",
+      "type": "double",
+      "x": "13",
+      "y": "1063",
+      "z": "500"
+     },
+     {
+      "grp": "2",
+      "id": "xq5oio",
+      "note": "Desk",
+      "type": "double",
+      "x": "2563",
+      "y": "538",
+      "z": "300"
+     },
+     {
+      "grp": "2",
+      "id": "znsu4z",
+      "note": "Desk",
+      "type": "double",
+      "x": "2563",
+      "y": "838",
+      "z": "300"
+     },
+     {
+      "grp": "",
+      "id": "ayn4ap",
+      "note": "",
+      "type": "data",
+      "x": "2563",
+      "y": "1138",
+      "z": "300"
+     },
+     {
+      "grp": "2",
+      "id": "1iap62",
+      "note": "",
+      "type": "double",
+      "x": "2463",
+      "y": "4113",
+      "z": "300"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 10.5 m². Sizes are rounded to 10 mm. No door was captured by the scan: check on site.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "505",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "1528",
+      "x": "16",
+      "y": "3695"
+     },
+     {
+      "d": "548",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "398",
+      "x": "0",
+      "y": "0"
+     },
+     {
+      "d": "1626",
+      "h": "",
+      "kind": "bed",
+      "label": "bed",
+      "w": "2206",
+      "x": "0",
+      "y": "1083"
+     },
+     {
+      "d": "732",
+      "h": "",
+      "kind": "table",
+      "label": "table",
+      "w": "393",
+      "x": "14",
+      "y": "2710"
+     }
+    ],
+    "fxDone": true,
+    "h": "2740",
+    "heat": "Radiators",
+    "heatW": "600",
+    "hv": [
+     {
+      "a": 0,
+      "b": 0,
+      "id": "7k3esy",
+      "type": "radiator",
+      "w": "700",
+      "x": "400",
+      "y": "75"
+     },
+     {
+      "id": "zsg1f9",
+      "type": "supply",
+      "x": "1285",
+      "y": "1985"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 3,
+      "d": "1400",
+      "h": "1000",
+      "id": "piymon",
+      "kind": "bed",
+      "label": "Double bed",
+      "qty": "1",
+      "w": "2050",
+      "x": "50",
+      "y": "1300"
+     },
+     {
+      "b": 3,
+      "brand": "Ethnicraft",
+      "d": "550",
+      "g": "piymon",
+      "h": "520",
+      "id": "3lrdqe",
+      "kind": "cabinet",
+      "label": "Bedside table",
+      "price": "599",
+      "product": "Spindle bedside table, teak",
+      "qty": "1",
+      "shop": "MisterDesign",
+      "size": "55 × 35 × 52 cm",
+      "url": "https://www.misterdesign.nl/ethnicraft-spindle-nachtkastje.html",
+      "ver": true,
+      "w": "350",
+      "x": "50",
+      "y": "730"
+     },
+     {
+      "b": 2,
+      "d": "600",
+      "h": "2720",
+      "id": "bdl1n8",
+      "kind": "wardrobe",
+      "label": "Built-in wardrobe",
+      "qty": "1",
+      "w": "1800",
+      "x": "100",
+      "y": "3575"
+     },
+     {
+      "b": 1,
+      "brand": "ferm LIVING",
+      "d": "1170",
+      "h": "730",
+      "id": "i5lr5m",
+      "kind": "desk",
+      "label": "Desk",
+      "price": "1040",
+      "product": "Feve desk, oiled walnut",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "117 × 60 × 73 cm",
+      "url": "https://www.nordicnest.nl/merken/ferm-living/feve-bureau-60x117-cm/?variantId=507282-01",
+      "ver": true,
+      "w": "600",
+      "x": "1955",
+      "y": "100"
+     },
+     {
+      "b": 3,
+      "brand": "Audo Copenhagen",
+      "d": "520",
+      "g": "i5lr5m",
+      "h": "800",
+      "id": "j45x37",
+      "kind": "chair",
+      "label": "Desk chair",
+      "price": "327.6",
+      "product": "Co chair, dark stained oak",
+      "qty": "1",
+      "shop": "MisterDesign",
+      "size": "52 × 50.5 × 80 cm",
+      "url": "https://www.misterdesign.nl/audo-copenhagen-co-chair-stoel.html",
+      "ver": true,
+      "w": "505",
+      "x": "1570",
+      "y": "425"
+     },
+     {
+      "b": 0,
+      "brand": "",
+      "d": "400",
+      "h": "1690",
+      "id": "7bj2mt",
+      "kind": "plant",
+      "label": "Olive tree",
+      "price": "149.95",
+      "product": "Artificial olive tree, 169 cm",
+      "qty": "1",
+      "shop": "Green Bubble",
+      "size": "169 cm high, without a decorative pot",
+      "url": "https://green-bubble.com/products/kunst-olijfboom-169cm",
+      "ver": true,
+      "w": "400",
+      "x": "0",
+      "y": "25"
+     }
+    ],
+    "l": "4200",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, soft white, washable matt",
+      "where": "walls and ceiling"
+     },
+     {
+      "name": "Smoked oak boards",
+      "where": "floor"
+     },
+     {
+      "name": "Oat linen",
+      "where": "bedding and curtains"
+     },
+     {
+      "name": "Walnut",
+      "where": "tables and shelves"
+     },
+     {
+      "name": "Walnut fronts",
+      "where": "wardrobe and cabinets"
+     },
+     {
+      "name": "Brushed brass",
+      "where": "lamps and handles"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 2,
+    "name": "Bedroom",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#efe9df",
+      "name": "Soft white"
+     },
+     {
+      "hex": "#b18d66",
+      "name": "Smoked oak boards"
+     },
+     {
+      "hex": "#7d5638",
+      "name": "Walnut"
+     },
+     {
+      "hex": "#d9ccb6",
+      "name": "Oat linen"
+     },
+     {
+      "hex": "#855d3e",
+      "name": "Walnut fronts"
+     },
+     {
+      "hex": "#9a5a3c",
+      "name": "Rust"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "Ground floor|Bedroom",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 10.5 m². Sizes are rounded to 10 mm. No door was captured by the scan: check on site.",
+    "turn": 0,
+    "use": "bedroom",
+    "v3e": false,
+    "v3p": false,
+    "w": "2580",
+    "windows": [],
+    "wkind": {
+     "E": "inner",
+     "N": "party",
+     "S": "inner",
+     "W": "party"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [],
+    "elec": [
+     {
+      "grp": "2",
+      "id": "jt2ew2",
+      "note": "",
+      "type": "light",
+      "x": "1185",
+      "y": "985",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "ifhl6a",
+      "note": "",
+      "type": "switch",
+      "x": "1188",
+      "y": "38",
+      "z": "1050"
+     },
+     {
+      "grp": "5",
+      "id": "43d0mo",
+      "note": "Hob",
+      "type": "cooker",
+      "x": "888",
+      "y": "38",
+      "z": "300"
+     },
+     {
+      "grp": "2",
+      "id": "eihifd",
+      "note": "Cooker hood",
+      "type": "socket",
+      "x": "1488",
+      "y": "38",
+      "z": "2100"
+     },
+     {
+      "grp": "6",
+      "id": "w8koqk",
+      "note": "Dishwasher",
+      "type": "appliance",
+      "x": "13",
+      "y": "1513",
+      "z": "500"
+     },
+     {
+      "grp": "4",
+      "id": "u40v2n",
+      "note": "Worktop",
+      "type": "double",
+      "wt": 1,
+      "x": "13",
+      "y": "1213",
+      "z": "1200"
+     },
+     {
+      "grp": "4",
+      "id": "eb46eu",
+      "note": "Worktop",
+      "type": "double",
+      "wt": 1,
+      "x": "588",
+      "y": "13",
+      "z": "1200"
+     },
+     {
+      "grp": "4",
+      "id": "oqqimj",
+      "note": "Worktop",
+      "type": "double",
+      "wt": 1,
+      "x": "13",
+      "y": "913",
+      "z": "1200"
+     },
+     {
+      "grp": "2",
+      "id": "nf9pf9",
+      "note": "Boiler",
+      "type": "appliance",
+      "x": "288",
+      "y": "13",
+      "z": "1500"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 7.2 m². This room is not a true rectangle, so it is drawn as a straight 3940 × 2500 mm box; part of that box lies outside the room. Check the floor plan before placing furniture. 1 scanned door is not on a straight side of this box; see the floor plan.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "1644",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "448",
+      "x": "0",
+      "y": "471"
+     },
+     {
+      "d": "553",
+      "h": "",
+      "kind": "kitchen",
+      "label": "oven",
+      "w": "657",
+      "x": "817",
+      "y": "0"
+     },
+     {
+      "d": "1491",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "670",
+      "x": "0",
+      "y": "554"
+     },
+     {
+      "d": "550",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "760",
+      "x": "1468",
+      "y": "20"
+     },
+     {
+      "d": "433",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "1583",
+      "x": "0",
+      "y": "0"
+     },
+     {
+      "d": "517",
+      "h": "",
+      "kind": "chair",
+      "label": "chair",
+      "w": "475",
+      "x": "2387",
+      "y": "739"
+     },
+     {
+      "d": "320",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "820",
+      "x": "1344",
+      "y": "2180"
+     },
+     {
+      "d": "527",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "824",
+      "x": "0",
+      "y": "0"
+     }
+    ],
+    "fxDone": true,
+    "h": "2640",
+    "heat": "Radiators",
+    "heatW": "300",
+    "hv": [
+     {
+      "a": 0,
+      "b": 2,
+      "id": "czw3wv",
+      "type": "radiator",
+      "w": "400",
+      "x": "1100",
+      "y": "1940"
+     },
+     {
+      "id": "s93xwf",
+      "type": "extract",
+      "x": "1150",
+      "y": "300"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 3,
+      "d": "1644",
+      "fx": true,
+      "h": "900",
+      "id": "zylkkh",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "448",
+      "x": "25",
+      "y": "396"
+     },
+     {
+      "b": 0,
+      "d": "553",
+      "fx": true,
+      "h": "900",
+      "id": "80pzp7",
+      "kind": "kitchen",
+      "label": "oven",
+      "qty": "1",
+      "w": "657",
+      "x": "817",
+      "y": "25"
+     },
+     {
+      "b": 3,
+      "d": "1491",
+      "fx": true,
+      "h": "900",
+      "id": "721vfe",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "670",
+      "x": "25",
+      "y": "529"
+     },
+     {
+      "b": 0,
+      "d": "550",
+      "fx": true,
+      "h": "900",
+      "id": "8ufk7x",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "760",
+      "x": "1468",
+      "y": "70"
+     },
+     {
+      "b": 0,
+      "d": "433",
+      "fx": true,
+      "h": "900",
+      "id": "702hnq",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "1583",
+      "x": "0",
+      "y": "25"
+     },
+     {
+      "b": 0,
+      "d": "517",
+      "fx": true,
+      "h": "850",
+      "id": "ss4k3a",
+      "kind": "chair",
+      "label": "chair",
+      "qty": "1",
+      "w": "475",
+      "x": "2387",
+      "y": "739"
+     },
+     {
+      "b": 0,
+      "d": "320",
+      "fx": true,
+      "h": "900",
+      "id": "m8y09r",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "820",
+      "x": "1344",
+      "y": "2180"
+     },
+     {
+      "b": 0,
+      "d": "527",
+      "fx": true,
+      "h": "900",
+      "id": "3n6g56",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "824",
+      "x": "0",
+      "y": "0"
+     }
+    ],
+    "l": "2500",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, soft white, washable matt",
+      "where": "walls and ceiling"
+     },
+     {
+      "name": "Smoked oak boards",
+      "where": "floor"
+     },
+     {
+      "name": "Walnut fronts fronts",
+      "where": "kitchen cabinets"
+     },
+     {
+      "name": "Warm grey stone tile",
+      "where": "wall behind the worktop"
+     },
+     {
+      "name": "Walnut",
+      "where": "worktop or shelves"
+     },
+     {
+      "name": "Brushed brass",
+      "where": "lamps and handles"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 1,
+    "name": "Kitchen",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#efe9df",
+      "name": "Soft white"
+     },
+     {
+      "hex": "#b18d66",
+      "name": "Smoked oak boards"
+     },
+     {
+      "hex": "#7d5638",
+      "name": "Walnut"
+     },
+     {
+      "hex": "#d9ccb6",
+      "name": "Oat linen"
+     },
+     {
+      "hex": "#855d3e",
+      "name": "Walnut fronts"
+     },
+     {
+      "hex": "#9a5a3c",
+      "name": "Rust"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [
+     {
+      "gs": 1,
+      "id": "9m5l88",
+      "type": "sink",
+      "x": "13",
+      "y": "1213"
+     },
+     {
+      "id": "u8dh2c",
+      "type": "dish",
+      "x": "13",
+      "y": "1513"
+     },
+     {
+      "id": "jptp6t",
+      "type": "boiler",
+      "x": "313",
+      "y": "13"
+     }
+    ],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "Ground floor|Kitchen",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 7.2 m². This room is not a true rectangle, so it is drawn as a straight 3940 × 2500 mm box; part of that box lies outside the room. Check the floor plan before placing furniture. 1 scanned door is not on a straight side of this box; see the floor plan.",
+    "turn": 0,
+    "use": "kitchen",
+    "v3e": false,
+    "v3p": false,
+    "w": "3940",
+    "windows": [],
+    "wkind": {
+     "E": "none",
+     "N": "inner",
+     "S": "party",
+     "W": "party"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [],
+    "elec": [
+     {
+      "grp": "3",
+      "id": "51bpla",
+      "note": "",
+      "type": "light",
+      "x": "1185",
+      "y": "785",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "iyphr8",
+      "note": "",
+      "type": "switch",
+      "x": "1388",
+      "y": "38",
+      "z": "1050"
+     },
+     {
+      "grp": "7",
+      "id": "lp1c2u",
+      "note": "Washing machine",
+      "type": "appliance",
+      "x": "2288",
+      "y": "1338",
+      "z": "900"
+     },
+     {
+      "grp": "3",
+      "id": "p2h779",
+      "note": "Above the mirror",
+      "type": "wall",
+      "x": "988",
+      "y": "13",
+      "z": "1900"
+     },
+     {
+      "grp": "3",
+      "id": "ff0tkm",
+      "note": "Next to the basin",
+      "type": "socket",
+      "x": "1688",
+      "y": "38",
+      "z": "1100"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 3.9 m². Sizes are rounded to 10 mm. No door was captured by the scan: check on site.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "1673",
+      "h": "",
+      "kind": "bath",
+      "label": "bath",
+      "w": "724",
+      "x": "0",
+      "y": "0"
+     },
+     {
+      "d": "398",
+      "h": "",
+      "kind": "basin",
+      "label": "sink",
+      "w": "569",
+      "x": "701",
+      "y": "0"
+     },
+     {
+      "d": "632",
+      "h": "",
+      "kind": "washer",
+      "label": "washer",
+      "w": "579",
+      "x": "1635",
+      "y": "1026"
+     }
+    ],
+    "fxDone": true,
+    "h": "2740",
+    "heat": "Radiators",
+    "heatW": "400",
+    "hv": [
+     {
+      "a": 0,
+      "b": 0,
+      "id": "kp95fq",
+      "type": "radiator",
+      "w": "500",
+      "x": "1600",
+      "y": "75"
+     },
+     {
+      "id": "3w8yvs",
+      "type": "extract",
+      "x": "350",
+      "y": "850"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 3,
+      "d": "1673",
+      "fx": true,
+      "h": "600",
+      "id": "0um4pa",
+      "kind": "bath",
+      "label": "bath",
+      "qty": "1",
+      "w": "724",
+      "x": "0",
+      "y": "0"
+     },
+     {
+      "b": 0,
+      "d": "398",
+      "fx": true,
+      "h": "850",
+      "id": "0t1p68",
+      "kind": "basin",
+      "label": "Washbasin",
+      "qty": "1",
+      "w": "569",
+      "x": "701",
+      "y": "25"
+     },
+     {
+      "b": 1,
+      "d": "632",
+      "fx": true,
+      "h": "850",
+      "id": "930p6d",
+      "kind": "washer",
+      "label": "washer",
+      "qty": "1",
+      "w": "579",
+      "x": "1635",
+      "y": "1026"
+     }
+    ],
+    "l": "1700",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, soft white, washable matt",
+      "where": "ceiling and dry walls"
+     },
+     {
+      "name": "Warm grey stone tile",
+      "where": "floor and wet walls"
+     },
+     {
+      "name": "Brushed brass fittings",
+      "where": "taps, handles and hooks"
+     },
+     {
+      "name": "Walnut fronts cabinet",
+      "where": "vanity"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 1,
+    "name": "Bathroom",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#efe9df",
+      "name": "Soft white"
+     },
+     {
+      "hex": "#b9ad9c",
+      "name": "Warm grey stone tile"
+     },
+     {
+      "hex": "#855d3e",
+      "name": "Walnut fronts"
+     },
+     {
+      "hex": "#9a5a3c",
+      "name": "Rust"
+     },
+     {
+      "hex": "#b3925a",
+      "name": "Brushed brass"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "Ground floor|Bathroom",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 3.9 m². Sizes are rounded to 10 mm. No door was captured by the scan: check on site.",
+    "turn": 0,
+    "use": "bathroom",
+    "v3e": false,
+    "v3p": false,
+    "w": "2340",
+    "windows": [],
+    "wkind": {
+     "E": "inner",
+     "N": "inner",
+     "S": "inner",
+     "W": "party"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [],
+    "elec": [
+     {
+      "grp": "2",
+      "id": "lryfxe",
+      "note": "",
+      "type": "light",
+      "x": "485",
+      "y": "585",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "l5r5ih",
+      "note": "",
+      "type": "switch",
+      "x": "863",
+      "y": "738",
+      "z": "1050"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 0.9 m². Sizes are rounded to 10 mm. No door was captured by the scan: check on site.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "714",
+      "h": "",
+      "kind": "wc",
+      "label": "toilet",
+      "w": "438",
+      "x": "151",
+      "y": "446"
+     }
+    ],
+    "fxDone": true,
+    "h": "2640",
+    "heat": "Radiators",
+    "heatW": "",
+    "hv": [
+     {
+      "id": "7abijd",
+      "type": "extract",
+      "x": "350",
+      "y": "700"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 2,
+      "d": "714",
+      "fx": true,
+      "h": "800",
+      "id": "od4vbw",
+      "kind": "wc",
+      "label": "toilet",
+      "qty": "1",
+      "w": "438",
+      "x": "151",
+      "y": "346"
+     }
+    ],
+    "l": "1160",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, soft white, washable matt",
+      "where": "ceiling and dry walls"
+     },
+     {
+      "name": "Warm grey stone tile",
+      "where": "floor and wet walls"
+     },
+     {
+      "name": "Brushed brass fittings",
+      "where": "taps, handles and hooks"
+     },
+     {
+      "name": "Walnut fronts cabinet",
+      "where": "vanity"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 1,
+    "name": "Toilet",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#efe9df",
+      "name": "Soft white"
+     },
+     {
+      "hex": "#b9ad9c",
+      "name": "Warm grey stone tile"
+     },
+     {
+      "hex": "#855d3e",
+      "name": "Walnut fronts"
+     },
+     {
+      "hex": "#9a5a3c",
+      "name": "Rust"
+     },
+     {
+      "hex": "#b3925a",
+      "name": "Brushed brass"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [
+     {
+      "id": "o0c223",
+      "type": "stack",
+      "x": "313",
+      "y": "1063"
+     }
+    ],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "Ground floor|Toilet",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 0.9 m². Sizes are rounded to 10 mm. No door was captured by the scan: check on site.",
+    "turn": 0,
+    "use": "toilet",
+    "v3e": false,
+    "v3p": false,
+    "w": "900",
+    "windows": [],
+    "wkind": {
+     "E": "inner",
+     "N": "inner",
+     "S": "inner",
+     "W": "inner"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [],
+    "elec": [
+     {
+      "grp": "3",
+      "id": "yvpkga",
+      "note": "",
+      "type": "light",
+      "x": "1285",
+      "y": "1785",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "ktfip9",
+      "note": "",
+      "type": "switch",
+      "x": "88",
+      "y": "1788",
+      "z": "1050"
+     },
+     {
+      "grp": "3",
+      "id": "3pr190",
+      "note": "Desk",
+      "type": "double",
+      "x": "88",
+      "y": "1488",
+      "z": "300"
+     },
+     {
+      "grp": "3",
+      "id": "gl5hmq",
+      "note": "Desk",
+      "type": "double",
+      "x": "88",
+      "y": "1188",
+      "z": "300"
+     },
+     {
+      "grp": "",
+      "id": "n70ydh",
+      "note": "",
+      "type": "data",
+      "x": "113",
+      "y": "888",
+      "z": "300"
+     },
+     {
+      "grp": "3",
+      "id": "6b9tp8",
+      "note": "",
+      "type": "double",
+      "x": "3813",
+      "y": "38",
+      "z": "300"
+     },
+     {
+      "grp": "3",
+      "id": "i0kvdd",
+      "note": "",
+      "type": "double",
+      "x": "13",
+      "y": "4713",
+      "z": "300"
+     },
+     {
+      "grp": "3",
+      "id": "vl2kc8",
+      "note": "",
+      "type": "double",
+      "x": "2638",
+      "y": "2563",
+      "z": "300"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 13.1 m². This room is not a true rectangle, so it is drawn as a straight 3780 × 4900 mm box; part of that box lies outside the room. Check the floor plan before placing furniture. No door was captured by the scan: check on site.",
+    "ewall": "N",
+    "exist": [],
+    "fxDone": true,
+    "h": "2740",
+    "heat": "Radiators",
+    "heatW": "850",
+    "hv": [
+     {
+      "a": 0,
+      "b": 0,
+      "id": "jv45ma",
+      "type": "radiator",
+      "w": "1000",
+      "x": "1650",
+      "y": "75"
+     },
+     {
+      "id": "veeh05",
+      "type": "supply",
+      "x": "1285",
+      "y": "1785"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 3,
+      "brand": "ferm LIVING",
+      "d": "1170",
+      "h": "730",
+      "id": "hsu86b",
+      "kind": "desk",
+      "label": "Desk",
+      "price": "1040",
+      "product": "Feve desk, oiled walnut",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "117 × 60 × 73 cm",
+      "url": "https://www.nordicnest.nl/merken/ferm-living/feve-bureau-60x117-cm/?variantId=507282-01",
+      "ver": true,
+      "w": "600",
+      "x": "100",
+      "y": "1050"
+     },
+     {
+      "b": 1,
+      "brand": "Audo Copenhagen",
+      "d": "520",
+      "g": "hsu86b",
+      "h": "800",
+      "id": "ld80yd",
+      "kind": "chair",
+      "label": "Desk chair",
+      "price": "327.6",
+      "product": "Co chair, dark stained oak",
+      "qty": "1",
+      "shop": "MisterDesign",
+      "size": "52 × 50.5 × 80 cm",
+      "url": "https://www.misterdesign.nl/audo-copenhagen-co-chair-stoel.html",
+      "ver": true,
+      "w": "505",
+      "x": "580",
+      "y": "1375"
+     },
+     {
+      "b": 3,
+      "brand": "1898",
+      "d": "650",
+      "h": "860",
+      "id": "9gx5jf",
+      "kind": "chair",
+      "label": "Armchair",
+      "price": "818",
+      "product": "Loholm swivel armchair, Bern Beige",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "65 × 70 × 86 cm",
+      "url": "https://www.nordicnest.nl/merken/1898/loholm-fauteuil-met-draaifunctie/?variantId=655992-01",
+      "ver": true,
+      "w": "700",
+      "x": "100",
+      "y": "3600"
+     },
+     {
+      "b": 0,
+      "brand": "Bolia",
+      "d": "340",
+      "h": "1850",
+      "id": "gt2i4l",
+      "kind": "shelf",
+      "label": "Bookshelf",
+      "price": "1161",
+      "product": "Kari shelf, high, oiled oak",
+      "qty": "1",
+      "shop": "Bolia",
+      "size": "90 × 34 × 185 cm",
+      "url": "https://www.bolia.com/nl-nl/producten/04-155-01_00001/",
+      "ver": true,
+      "w": "900",
+      "x": "150",
+      "y": "25"
+     },
+     {
+      "b": 0,
+      "brand": "",
+      "d": "400",
+      "h": "1690",
+      "id": "8d07qc",
+      "kind": "plant",
+      "label": "Plant",
+      "price": "149.95",
+      "product": "Artificial olive tree, 169 cm",
+      "qty": "1",
+      "shop": "Green Bubble",
+      "size": "169 cm high, without a decorative pot",
+      "url": "https://green-bubble.com/products/kunst-olijfboom-169cm",
+      "ver": true,
+      "w": "400",
+      "x": "2350",
+      "y": "25"
+     }
+    ],
+    "l": "4900",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, soft white, washable matt",
+      "where": "walls and ceiling"
+     },
+     {
+      "name": "Smoked oak boards",
+      "where": "floor"
+     },
+     {
+      "name": "Oat linen",
+      "where": "chair"
+     },
+     {
+      "name": "Walnut",
+      "where": "tables and shelves"
+     },
+     {
+      "name": "Brushed brass",
+      "where": "lamps and handles"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 6,
+    "name": "Office / bedroom",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#efe9df",
+      "name": "Soft white"
+     },
+     {
+      "hex": "#b18d66",
+      "name": "Smoked oak boards"
+     },
+     {
+      "hex": "#7d5638",
+      "name": "Walnut"
+     },
+     {
+      "hex": "#d9ccb6",
+      "name": "Oat linen"
+     },
+     {
+      "hex": "#855d3e",
+      "name": "Walnut fronts"
+     },
+     {
+      "hex": "#9a5a3c",
+      "name": "Rust"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "Ground floor|Office / bedroom",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 13.1 m². This room is not a true rectangle, so it is drawn as a straight 3780 × 4900 mm box; part of that box lies outside the room. Check the floor plan before placing furniture. No door was captured by the scan: check on site.",
+    "turn": 0,
+    "use": "office",
+    "v3e": false,
+    "v3p": false,
+    "w": "3780",
+    "windows": [],
+    "wkind": {
+     "E": "none",
+     "N": "party",
+     "S": "none",
+     "W": "inner"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [
+     {
+      "at": "0",
+      "w": "877",
+      "wall": "W"
+     },
+     {
+      "at": "147",
+      "w": "833",
+      "wall": "E"
+     }
+    ],
+    "elec": [
+     {
+      "grp": "",
+      "id": "i9132h",
+      "type": "meter",
+      "x": "338",
+      "y": "13",
+      "z": "1400"
+     },
+     {
+      "grp": "1",
+      "id": "0fzh8l",
+      "note": "",
+      "type": "light",
+      "x": "785",
+      "y": "485",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "w0o4f0",
+      "note": "",
+      "type": "switch",
+      "x": "1638",
+      "y": "38",
+      "z": "1050"
+     },
+     {
+      "grp": "1",
+      "id": "rpd981",
+      "note": "",
+      "type": "double",
+      "x": "963",
+      "y": "938",
+      "z": "300"
+     },
+     {
+      "grp": "1",
+      "id": "7tveos",
+      "note": "Escape route",
+      "type": "smoke",
+      "x": "985",
+      "y": "285",
+      "z": "0"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 1.6 m². Sizes are rounded to 10 mm.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "106",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "799",
+      "x": "540",
+      "y": "0"
+     }
+    ],
+    "fxDone": true,
+    "h": "2640",
+    "heat": "Radiators",
+    "heatW": "50",
+    "hv": [],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 0,
+      "brand": "Audo Copenhagen",
+      "d": "35",
+      "h": "1700",
+      "id": "tterxw",
+      "kind": "mirror",
+      "label": "Mirror",
+      "price": "611.1",
+      "product": "Norm floor mirror, black",
+      "qty": "1",
+      "shop": "Nordic Nest",
+      "size": "60 × 3.5 × 170 cm",
+      "url": "https://www.nordicnest.nl/merken/audo-copenhagen/norm-floor-vloerspiegel/?variantId=30809-01",
+      "ver": true,
+      "w": "600",
+      "x": "300",
+      "y": "0"
+     }
+    ],
+    "l": "980",
+    "leftOut": [
+     "Shoe cabinet"
+    ],
+    "materials": [
+     {
+      "name": "Wall paint, soft white, washable matt",
+      "where": "walls and ceiling"
+     },
+     {
+      "name": "Smoked oak boards",
+      "where": "floor"
+     },
+     {
+      "name": "Brushed brass",
+      "where": "lamps and handles"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 1,
+    "name": "Hall",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#efe9df",
+      "name": "Soft white"
+     },
+     {
+      "hex": "#b18d66",
+      "name": "Smoked oak boards"
+     },
+     {
+      "hex": "#7d5638",
+      "name": "Walnut"
+     },
+     {
+      "hex": "#d9ccb6",
+      "name": "Oat linen"
+     },
+     {
+      "hex": "#855d3e",
+      "name": "Walnut fronts"
+     },
+     {
+      "hex": "#9a5a3c",
+      "name": "Rust"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [
+     {
+      "id": "jbx2qr",
+      "type": "in",
+      "x": "38",
+      "y": "63"
+     }
+    ],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "Ground floor|Hall",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 1.6 m². Sizes are rounded to 10 mm.",
+    "turn": 0,
+    "use": "hall",
+    "v3e": false,
+    "v3p": false,
+    "w": "1680",
+    "windows": [],
+    "wkind": {
+     "E": "inner",
+     "N": "party",
+     "S": "party",
+     "W": "party"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   }
+  ],
+  "scans": [
+   {
+    "H": 2636,
+    "L": 9399,
+    "W": 9824,
+    "at": "2026-12-28",
+    "floor": "Ground floor",
+    "kind": "plan",
+    "nD": 2,
+    "nW": 23,
+    "nWin": 1,
+    "name": "scan.json",
+    "walls": []
+   }
+  ],
+  "tech": {
+   "f0": {
+    "elec": {
+     "own": false,
+     "sig": "1pvnaru"
+    },
+    "hv": {
+     "own": false,
+     "sig": "1pvnaru"
+    },
+    "pl": {
+     "own": false,
+     "sig": "1pvnaru"
+    }
+   }
+  }
+ },
+ "todo": [],
+ "updated": 1798483270926,
+ "via": ""
+}

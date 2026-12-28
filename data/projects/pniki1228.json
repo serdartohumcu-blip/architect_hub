@@ -1,0 +1,4781 @@
+{
+ "address": "",
+ "budget": {
+  "calc": {
+   "pm": "",
+   "sub": ""
+  },
+  "lines": [],
+  "mw": []
+ },
+ "client": "",
+ "cover": "",
+ "design": {
+  "links": [],
+  "notes": "The Storage room (9.5 m², with a window) is only used for storage or wardrobes now. A new plan may give it a better use, as long as there is still enough storage space somewhere.",
+  "steps": {
+   "2D plan from photos": true,
+   "Moodboard & materials": true,
+   "Photos of the place": true
+  }
+ },
+ "docs": [],
+ "expenses": [],
+ "kind": "Renovation",
+ "log": [],
+ "name": "Niki",
+ "next": "",
+ "notes": "",
+ "photos": [],
+ "plan": [],
+ "scope": "",
+ "status": "Lead",
+ "studio": {
+  "hfloor": 0,
+  "house": {
+   "at": "2026-12-28",
+   "bldg": {
+    "type": "none"
+   },
+   "fase": "SO · schetsontwerp",
+   "floors": [
+    {
+     "area": 59.62,
+     "facade": {
+      "E": "none",
+      "N": "none",
+      "S": "none",
+      "W": "none"
+     },
+     "fixed": [],
+     "furn": [
+      {
+       "kind": "sofa",
+       "label": "sofa",
+       "pts": [
+        [
+         0,
+         3759
+        ],
+        [
+         2772,
+         3759
+        ],
+        [
+         2772,
+         4928
+        ],
+        [
+         0,
+         4928
+        ]
+       ]
+      },
+      {
+       "kind": "table",
+       "label": "table",
+       "pts": [
+        [
+         2523,
+         7674
+        ],
+        [
+         2523,
+         6525
+        ],
+        [
+         3611,
+         6525
+        ],
+        [
+         3611,
+         7674
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         10543,
+         4790
+        ],
+        [
+         10543,
+         5369
+        ],
+        [
+         9923,
+         5369
+        ],
+        [
+         9923,
+         4790
+        ]
+       ]
+      },
+      {
+       "kind": "kitchen",
+       "label": "hob",
+       "pts": [
+        [
+         8464,
+         8015
+        ],
+        [
+         8464,
+         7579
+        ],
+        [
+         8956,
+         7579
+        ],
+        [
+         8956,
+         8015
+        ]
+       ]
+      },
+      {
+       "kind": "basin",
+       "label": "sink",
+       "pts": [
+        [
+         5503,
+         1622
+        ],
+        [
+         5884,
+         1622
+        ],
+        [
+         5884,
+         2026
+        ],
+        [
+         5503,
+         2026
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         1613,
+         8035
+        ],
+        [
+         541,
+         8035
+        ],
+        [
+         541,
+         7541
+        ],
+        [
+         1613,
+         7541
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         3807,
+         6852
+        ],
+        [
+         3807,
+         7347
+        ],
+        [
+         3247,
+         7347
+        ],
+        [
+         3247,
+         6852
+        ]
+       ]
+      },
+      {
+       "kind": "washer",
+       "label": "washer",
+       "pts": [
+        [
+         10543,
+         5437
+        ],
+        [
+         10543,
+         6047
+        ],
+        [
+         9918,
+         6047
+        ],
+        [
+         9918,
+         5437
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         8464,
+         7905
+        ],
+        [
+         8464,
+         5678
+        ],
+        [
+         9044,
+         5678
+        ],
+        [
+         9044,
+         7905
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         2327,
+         7347
+        ],
+        [
+         2327,
+         6852
+        ],
+        [
+         2887,
+         6852
+        ],
+        [
+         2887,
+         7347
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         10543,
+         5691
+        ],
+        [
+         10543,
+         6602
+        ],
+        [
+         9855,
+         6602
+        ],
+        [
+         9855,
+         5691
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         7250,
+         3395
+        ],
+        [
+         7762,
+         3465
+        ],
+        [
+         7714,
+         3812
+        ],
+        [
+         7202,
+         3742
+        ]
+       ]
+      },
+      {
+       "kind": "wc",
+       "label": "toilet",
+       "pts": [
+        [
+         4843,
+         2274
+        ],
+        [
+         4883,
+         1858
+        ],
+        [
+         5538,
+         1921
+        ],
+        [
+         5498,
+         2337
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         12462,
+         3079
+        ],
+        [
+         12462,
+         3553
+        ],
+        [
+         12006,
+         3553
+        ],
+        [
+         12006,
+         3078
+        ]
+       ]
+      },
+      {
+       "kind": "sofa",
+       "label": "sofa",
+       "pts": [
+        [
+         0,
+         5942
+        ],
+        [
+         0,
+         4956
+        ],
+        [
+         1128,
+         4956
+        ],
+        [
+         1128,
+         5942
+        ]
+       ]
+      },
+      {
+       "kind": "bed",
+       "label": "bed",
+       "pts": [
+        [
+         12497,
+         1557
+        ],
+        [
+         12495,
+         3137
+        ],
+        [
+         10503,
+         3135
+        ],
+        [
+         10504,
+         1555
+        ]
+       ]
+      },
+      {
+       "kind": "basin",
+       "label": "sink",
+       "pts": [
+        [
+         6205,
+         1636
+        ],
+        [
+         6714,
+         1636
+        ],
+        [
+         6714,
+         2014
+        ],
+        [
+         6205,
+         2014
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         12495,
+         3995
+        ],
+        [
+         12495,
+         5005
+        ],
+        [
+         11889,
+         5005
+        ],
+        [
+         11889,
+         3995
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         10468,
+         921
+        ],
+        [
+         10842,
+         678
+        ],
+        [
+         11101,
+         1077
+        ],
+        [
+         10727,
+         1320
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         6175,
+         1596
+        ],
+        [
+         6804,
+         1596
+        ],
+        [
+         6804,
+         2044
+        ],
+        [
+         6175,
+         2044
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         8464,
+         7606
+        ],
+        [
+         8464,
+         5628
+        ],
+        [
+         8852,
+         5628
+        ],
+        [
+         8852,
+         7606
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         11042,
+         581
+        ],
+        [
+         11441,
+         391
+        ],
+        [
+         11640,
+         810
+        ],
+        [
+         11241,
+         1000
+        ]
+       ]
+      }
+     ],
+     "gaps": [
+      "Toilet: the wall towards the hall and its 0.70 m door are assumed, not scanned. Measure the wall, the door and which way it opens."
+     ],
+     "h": "2518",
+     "hMax": 2790,
+     "hMin": 2310,
+     "how": "Measured with LiDAR (Apple RoomPlan): walls, doors and windows come straight from the scan.",
+     "idoors": [
+      {
+       "at": "686",
+       "side": "a",
+       "swing": "left",
+       "w": "721",
+       "wall": "23"
+      },
+      {
+       "at": "111",
+       "side": "a",
+       "swing": "left",
+       "w": "701",
+       "wall": "13"
+      },
+      {
+       "at": "285",
+       "side": "a",
+       "swing": "left",
+       "to": "front",
+       "w": "763",
+       "wall": "5"
+      },
+      {
+       "at": "791",
+       "side": "a",
+       "swing": "left",
+       "w": "689",
+       "wall": "15"
+      },
+      {
+       "at": "2435",
+       "side": "a",
+       "swing": "left",
+       "to": "space",
+       "w": "769",
+       "wall": "27"
+      },
+      {
+       "at": "35",
+       "side": "a",
+       "swing": "left",
+       "to": "space",
+       "w": "617",
+       "wall": "27"
+      },
+      {
+       "at": "28",
+       "side": "a",
+       "swing": "left",
+       "w": "706",
+       "wall": "32"
+      },
+      {
+       "at": "0",
+       "leaf": "none",
+       "side": "a",
+       "swing": "left",
+       "w": "1066",
+       "wall": "33"
+      },
+      {
+       "at": "470",
+       "side": "a",
+       "src": "assumed",
+       "swing": "right",
+       "w": "700",
+       "wall": "35"
+      }
+     ],
+     "iwins": [
+      {
+       "at": "2318",
+       "hh": "1683",
+       "sill": "660",
+       "w": "1155",
+       "wall": "0"
+      },
+      {
+       "at": "939",
+       "hh": "1738",
+       "sill": "649",
+       "w": "1102",
+       "wall": "1"
+      },
+      {
+       "at": "2844",
+       "hh": "1766",
+       "sill": "602",
+       "w": "1113",
+       "wall": "1"
+      },
+      {
+       "at": "569",
+       "hh": "1659",
+       "sill": "794",
+       "w": "860",
+       "wall": "7"
+      },
+      {
+       "at": "494",
+       "hh": "1665",
+       "sill": "674",
+       "w": "902",
+       "wall": "19"
+      },
+      {
+       "at": "474",
+       "hh": "1765",
+       "sill": "605",
+       "w": "1126",
+       "wall": "20"
+      }
+     ],
+     "l": "8092",
+     "level": "1",
+     "measure": [],
+     "name": "1st floor",
+     "open": [],
+     "outline": [
+      [
+       12495,
+       8015
+      ],
+      [
+       10543,
+       8015
+      ],
+      [
+       8464,
+       8015
+      ],
+      [
+       8464,
+       4609
+      ],
+      [
+       4678,
+       4596
+      ],
+      [
+       4532,
+       4583
+      ],
+      [
+       4532,
+       6034
+      ],
+      [
+       4235,
+       6034
+      ],
+      [
+       4235,
+       6918
+      ],
+      [
+       4538,
+       7025
+      ],
+      [
+       4538,
+       8092
+      ],
+      [
+       0,
+       8092
+      ],
+      [
+       0,
+       3759
+      ],
+      [
+       4503,
+       3759
+      ],
+      [
+       4647,
+       3829
+      ],
+      [
+       4869,
+       1503
+      ],
+      [
+       7745,
+       1503
+      ],
+      [
+       8325,
+       1478
+      ],
+      [
+       9586,
+       1478
+      ],
+      [
+       11019,
+       0
+      ],
+      [
+       12497,
+       1370
+      ],
+      [
+       12495,
+       3553
+      ]
+     ],
+     "photos": [],
+     "rooms": [
+      {
+       "d": "",
+       "name": "Living / dining room",
+       "pt": true,
+       "use": "living",
+       "w": "",
+       "x": "1665",
+       "y": "5691"
+      },
+      {
+       "d": "",
+       "name": "Bedroom",
+       "pt": true,
+       "use": "bedroom",
+       "w": "",
+       "x": "10589",
+       "y": "2184"
+      },
+      {
+       "d": "",
+       "name": "Hall",
+       "pt": true,
+       "use": "hall",
+       "w": "",
+       "x": "6853",
+       "y": "4098"
+      },
+      {
+       "d": "",
+       "name": "Kitchen",
+       "pt": true,
+       "use": "kitchen",
+       "w": "",
+       "x": "9531",
+       "y": "6433"
+      },
+      {
+       "d": "",
+       "name": "Bathroom",
+       "pt": true,
+       "use": "bathroom",
+       "w": "",
+       "x": "6950",
+       "y": "2450"
+      },
+      {
+       "d": "",
+       "name": "Storage",
+       "pt": true,
+       "use": "storage",
+       "w": "",
+       "x": "11530",
+       "y": "4550"
+      },
+      {
+       "d": "",
+       "name": "Toilet",
+       "pt": true,
+       "use": "toilet",
+       "w": "",
+       "x": "5330",
+       "y": "1960"
+      }
+     ],
+     "roomsMade": true,
+     "src": "scan",
+     "w": "12497",
+     "walls": [
+      {
+       "face": {
+        "nx": 0,
+        "ny": 1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "outer",
+       "len": 4538,
+       "x1": 4638,
+       "x2": -165,
+       "y1": 8257,
+       "y2": 8257
+      },
+      {
+       "face": {
+        "nx": -1,
+        "ny": 0
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "outer",
+       "len": 4333,
+       "x1": -165,
+       "x2": -165,
+       "y1": 8257,
+       "y2": 3659
+      },
+      {
+       "face": {
+        "nx": 1,
+        "ny": 0
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 1451,
+       "x1": 4632,
+       "x2": 4632,
+       "y1": 4693,
+       "y2": 6134
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": 1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 297,
+       "x1": 4632,
+       "x2": 4335,
+       "y1": 6134,
+       "y2": 6134
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": -1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 4503,
+       "x1": -165,
+       "x2": 4526,
+       "y1": 3659,
+       "y2": 3659
+      },
+      {
+       "face": {
+        "nx": -0.9954762171518369,
+        "ny": -0.09501105769892854
+       },
+       "h": 2310,
+       "joined": true,
+       "kind": "party",
+       "len": 2337,
+       "x1": 4561,
+       "x2": 4778,
+       "y1": 3676,
+       "y2": 1403
+      },
+      {
+       "face": {
+        "nx": -0.717951887004606,
+        "ny": -0.6960927294165091
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 2059,
+       "x1": 9543,
+       "x2": 11060,
+       "y1": 1378,
+       "y2": -187
+      },
+      {
+       "face": {
+        "nx": 0.6798037256187022,
+        "ny": -0.7333940923098115
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "outer",
+       "len": 2015,
+       "x1": 11060,
+       "x2": 12597,
+       "y1": -187,
+       "y2": 1238
+      },
+      {
+       "face": {
+        "nx": 1,
+        "ny": 0
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 1067,
+       "x1": 4638,
+       "x2": 4638,
+       "y1": 6955,
+       "y2": 8257
+      },
+      {
+       "face": {
+        "nx": 1,
+        "ny": 0
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 884,
+       "x1": 4335,
+       "x2": 4335,
+       "y1": 6134,
+       "y2": 6848
+      },
+      {
+       "h": 2400,
+       "joined": true,
+       "kind": "inner",
+       "len": 366,
+       "x1": 8464,
+       "x2": 8830,
+       "y1": 5078,
+       "y2": 5078
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": -1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 253,
+       "x1": 12244,
+       "x2": 12597,
+       "y1": 1270,
+       "y2": 1270
+      },
+      {
+       "face": {
+        "nx": 0.33298289377405943,
+        "ny": -0.9429328674162618
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 321,
+       "x1": 4335,
+       "x2": 4638,
+       "y1": 6848,
+       "y2": 6955
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 952,
+       "x1": 5953,
+       "x2": 6588,
+       "y1": 2595,
+       "y2": 3304
+      },
+      {
+       "face": {
+        "nx": 0.4371927068727665,
+        "ny": -0.8993678541382626
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 160,
+       "x1": 4526,
+       "x2": 4561,
+       "y1": 3659,
+       "y2": 3676
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 4170,
+       "x1": 8325,
+       "x2": 12495,
+       "y1": 3553,
+       "y2": 3553
+      },
+      {
+       "face": {
+        "nx": 0.9999995803161562,
+        "ny": 0.0009161700231939132
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 2183,
+       "x1": 12597,
+       "x2": 12595,
+       "y1": 1270,
+       "y2": 3553
+      },
+      {
+       "face": {
+        "nx": 1,
+        "ny": 0
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 4462,
+       "x1": 12595,
+       "x2": 12595,
+       "y1": 3553,
+       "y2": 8180
+      },
+      {
+       "h": 2790,
+       "joined": true,
+       "kind": "inner",
+       "len": 3401,
+       "x1": 10543,
+       "x2": 10543,
+       "y1": 4614,
+       "y2": 8015
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": 1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "outer",
+       "len": 1952,
+       "x1": 12595,
+       "x2": 10543,
+       "y1": 8180,
+       "y2": 8180
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": 1
+       },
+       "h": 2400,
+       "joined": true,
+       "kind": "outer",
+       "len": 2079,
+       "x1": 10543,
+       "x2": 8364,
+       "y1": 8180,
+       "y2": 8180
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 1168,
+       "x1": 6588,
+       "x2": 7745,
+       "y1": 3304,
+       "y2": 3463
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 587,
+       "x1": 7745,
+       "x2": 8325,
+       "y1": 3463,
+       "y2": 3553
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 2075,
+       "x1": 8325,
+       "x2": 8325,
+       "y1": 1478,
+       "y2": 3553
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": -1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 1261,
+       "x1": 8325,
+       "x2": 9543,
+       "y1": 1378,
+       "y2": 1378
+      },
+      {
+       "face": {
+        "nx": -0.0886902079739272,
+        "ny": 0.9960592587841054
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 147,
+       "x1": 4669,
+       "x2": 4632,
+       "y1": 4696,
+       "y2": 4693
+      },
+      {
+       "face": {
+        "nx": -0.04306346287951577,
+        "ny": -0.9990723388047659
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 581,
+       "x1": 7741,
+       "x2": 8321,
+       "y1": 1403,
+       "y2": 1378
+      },
+      {
+       "face": {
+        "nx": -0.003433682874700625,
+        "ny": 0.999994104893582
+       },
+       "h": 2400,
+       "joined": true,
+       "kind": "party",
+       "len": 3786,
+       "x1": 8364,
+       "x2": 4678,
+       "y1": 4709,
+       "y2": 4696
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 1960,
+       "x1": 7745,
+       "x2": 7745,
+       "y1": 3463,
+       "y2": 1503
+      },
+      {
+       "h": 2400,
+       "joined": true,
+       "kind": "inner",
+       "len": 644,
+       "x1": 9108,
+       "x2": 8464,
+       "y1": 4609,
+       "y2": 4609
+      },
+      {
+       "face": {
+        "nx": -1,
+        "ny": 0
+       },
+       "h": 2400,
+       "joined": true,
+       "kind": "party",
+       "len": 3406,
+       "x1": 8364,
+       "x2": 8364,
+       "y1": 8180,
+       "y2": 4709
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 1092,
+       "x1": 5953,
+       "x2": 5953,
+       "y1": 1503,
+       "y2": 2595
+      },
+      {
+       "h": 2400,
+       "joined": true,
+       "kind": "inner",
+       "len": 855,
+       "x1": 4678,
+       "x2": 4503,
+       "y1": 4596,
+       "y2": 3759
+      },
+      {
+       "h": 2400,
+       "joined": true,
+       "kind": "inner",
+       "len": 1734,
+       "x1": 8809,
+       "x2": 10543,
+       "y1": 4614,
+       "y2": 4614
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": -1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 2876,
+       "x1": 4778,
+       "x2": 7745,
+       "y1": 1403,
+       "y2": 1403
+      },
+      {
+       "kind": "inner",
+       "src": "told",
+       "x1": 4676,
+       "x2": 5953,
+       "y1": 2473,
+       "y2": 2595
+      }
+     ]
+    }
+   ],
+   "measured": true,
+   "notes": [
+    "Survey by LiDAR scan (Apple RoomPlan); control measurements still to do.",
+    "Wall thicknesses assumed; load-bearing walls to be confirmed."
+   ],
+   "projno": "",
+   "sheet": "tech",
+   "source": "scan"
+  },
+  "look": "plaster",
+  "mini": true,
+  "newBrief": "Turn the Storage room beside the kitchen into a second bedroom, and find another place for what is stored there.\n- Second bedroom: a single bed (90 x 200 cm), a small desk with a chair, and a small wardrobe. The room is only about 1.9 m wide, so keep one clear walkway from the door to the window, and do not block the window.\n- Make it a closed room with a door. Prefer one short new wall across the passage, so that the main bedroom door and the kitchen opening are still reached from the hall.\n- Storage: the wardrobe that stands there now is about 100 x 60 cm. Move it to the main bedroom or another place that keeps doors and walkways free, and show where it goes.\n- Keep the living / dining room, kitchen, bathroom, toilet and main bedroom where they are. Move or remove as few walls as possible.\n- Keep all doors in the outside walls free.\n-the bathroom its its own room\n-entrence is next to bathroom,\n",
+  "proposals": [
+   {
+    "areas": [
+     {
+      "area": 19.4,
+      "name": "Living / dining room"
+     },
+     {
+      "area": 7.6,
+      "name": "Hall"
+     },
+     {
+      "area": 6.8,
+      "name": "Kitchen"
+     },
+     {
+      "area": 2.9,
+      "name": "Bathroom"
+     },
+     {
+      "area": 1.1,
+      "name": "Toilet"
+     },
+     {
+      "area": 10.5,
+      "name": "Bedroom"
+     },
+     {
+      "area": 8.4,
+      "name": "Bedroom 2"
+     }
+    ],
+    "at": "2026-12-28",
+    "brief": "Turn the Storage room beside the kitchen into a second bedroom, and find another place for what is stored there.\n- Second bedroom: a single bed (90 x 200 cm), a small desk with a chair, and a small wardrobe. The room is only about 1.9 m wide, so keep one clear walkway from the door to the window, and do not block the window.\n- Make it a closed room with a door. Prefer one short new wall across the passage, so that the main bedroom door and the kitchen opening are still reached from the hall.\n- Storage: the wardrobe that stands there now is about 100 x 60 cm. Move it to the main bedroom or another place that keeps doors and walkways free, and show where it goes.\n- Keep the living / dining room, kitchen, bathroom, toilet and main bedroom where they are. Move or remove as few walls as possible.\n- Keep all doors in the outside walls free.\n-the bathroom its its own room\n-entrence is next to bathroom,\n",
+    "checks": [
+     "Structure: walls 15 and 18 and the new wall's connection to them must be checked by a constructeur. Request the original building drawings, because wall thickness and load-bearing walls cannot be seen",
+     "Confirm that the 0.76 m door in wall 5 is the front door. Also check whether the 0.77 m and 0.62 m doors to the space outside this home are locked, shared or an escape route, and keep both free.",
+     "The 1.28 m toilet wall (35) and its 0.70 m door are assumed. Measure them and the swing direction. Also measure the ceiling height in every room, including the new bedroom.",
+     "Bedroom 2: check daylight and ventilation (Bbl) through the 0.90 m window, and add a smoke alarm. No drains move; the shower in the bathroom connects to the existing waste.",
+     "Permit: a non-load-bearing partition is usually permit-free. Check the VvE rules and the municipality if any structural work turns out to be needed."
+    ],
+    "floor": {
+     "area": 59.62,
+     "facade": {
+      "E": "none",
+      "N": "none",
+      "S": "none",
+      "W": "none"
+     },
+     "fixed": [],
+     "furn": [
+      {
+       "kind": "sofa",
+       "label": "sofa",
+       "pts": [
+        [
+         0,
+         3760
+        ],
+        [
+         2772,
+         3760
+        ],
+        [
+         2772,
+         4929
+        ],
+        [
+         0,
+         4929
+        ]
+       ]
+      },
+      {
+       "kind": "sofa",
+       "label": "sofa",
+       "pts": [
+        [
+         71,
+         6013
+        ],
+        [
+         71,
+         4885
+        ],
+        [
+         1057,
+         4885
+        ],
+        [
+         1057,
+         6013
+        ]
+       ]
+      },
+      {
+       "kind": "table",
+       "label": "dining table",
+       "pts": [
+        [
+         2493,
+         6556
+        ],
+        [
+         3642,
+         6556
+        ],
+        [
+         3642,
+         7644
+        ],
+        [
+         2493,
+         7644
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         2887,
+         6853
+        ],
+        [
+         2887,
+         7348
+        ],
+        [
+         2327,
+         7348
+        ],
+        [
+         2327,
+         6853
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         3247,
+         7348
+        ],
+        [
+         3247,
+         6853
+        ],
+        [
+         3807,
+         6853
+        ],
+        [
+         3807,
+         7348
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         1613,
+         8035
+        ],
+        [
+         541,
+         8035
+        ],
+        [
+         541,
+         7541
+        ],
+        [
+         1613,
+         7541
+        ]
+       ]
+      },
+      {
+       "kind": "kitchen",
+       "label": "kitchen run",
+       "pts": [
+        [
+         8464,
+         7906
+        ],
+        [
+         8464,
+         5679
+        ],
+        [
+         9044,
+         5679
+        ],
+        [
+         9044,
+         7906
+        ]
+       ]
+      },
+      {
+       "kind": "kitchen",
+       "label": "hob",
+       "pts": [
+        [
+         8464,
+         8015
+        ],
+        [
+         8464,
+         7579
+        ],
+        [
+         8956,
+         7579
+        ],
+        [
+         8956,
+         8015
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         10543,
+         4791
+        ],
+        [
+         10543,
+         5370
+        ],
+        [
+         9923,
+         5370
+        ],
+        [
+         9923,
+         4791
+        ]
+       ]
+      },
+      {
+       "kind": "washer",
+       "label": "washer",
+       "pts": [
+        [
+         10544,
+         5437
+        ],
+        [
+         10544,
+         6047
+        ],
+        [
+         9919,
+         6047
+        ],
+        [
+         9919,
+         5437
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "cabinet",
+       "pts": [
+        [
+         10543,
+         5692
+        ],
+        [
+         10543,
+         6603
+        ],
+        [
+         9855,
+         6603
+        ],
+        [
+         9855,
+         5692
+        ]
+       ]
+      },
+      {
+       "kind": "wc",
+       "label": "wc",
+       "pts": [
+        [
+         4982,
+         1769
+        ],
+        [
+         5400,
+         1769
+        ],
+        [
+         5400,
+         2427
+        ],
+        [
+         4982,
+         2427
+        ]
+       ]
+      },
+      {
+       "kind": "basin",
+       "label": "hand basin",
+       "pts": [
+        [
+         5504,
+         1622
+        ],
+        [
+         5885,
+         1622
+        ],
+        [
+         5885,
+         2026
+        ],
+        [
+         5504,
+         2026
+        ]
+       ]
+      },
+      {
+       "kind": "basin",
+       "label": "basin with vanity",
+       "pts": [
+        [
+         6176,
+         1596
+        ],
+        [
+         6805,
+         1596
+        ],
+        [
+         6805,
+         2044
+        ],
+        [
+         6176,
+         2044
+        ]
+       ]
+      },
+      {
+       "kind": "shower",
+       "label": "shower",
+       "pts": [
+        [
+         6795,
+         1553
+        ],
+        [
+         7695,
+         1553
+        ],
+        [
+         7695,
+         2453
+        ],
+        [
+         6795,
+         2453
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "hall cabinet",
+       "pts": [
+        [
+         7224,
+         3429
+        ],
+        [
+         7741,
+         3429
+        ],
+        [
+         7741,
+         3779
+        ],
+        [
+         7224,
+         3779
+        ]
+       ]
+      },
+      {
+       "kind": "bed",
+       "label": "double bed",
+       "pts": [
+        [
+         10710,
+         1350
+        ],
+        [
+         12290,
+         1350
+        ],
+        [
+         12290,
+         3342
+        ],
+        [
+         10710,
+         3342
+        ]
+       ]
+      },
+      {
+       "kind": "cabinet",
+       "label": "bedside cabinet",
+       "pts": [
+        [
+         12462,
+         3079
+        ],
+        [
+         12462,
+         3553
+        ],
+        [
+         12006,
+         3553
+        ],
+        [
+         12006,
+         3079
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         10562,
+         761
+        ],
+        [
+         11008,
+         761
+        ],
+        [
+         11008,
+         1237
+        ],
+        [
+         10562,
+         1237
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "chair",
+       "pts": [
+        [
+         11120,
+         464
+        ],
+        [
+         11562,
+         464
+        ],
+        [
+         11562,
+         928
+        ],
+        [
+         11120,
+         928
+        ]
+       ]
+      },
+      {
+       "kind": "wardrobe",
+       "label": "relocated storage wardrobe",
+       "pts": [
+        [
+         8500,
+         1528
+        ],
+        [
+         9500,
+         1528
+        ],
+        [
+         9500,
+         2128
+        ],
+        [
+         8500,
+         2128
+        ]
+       ]
+      },
+      {
+       "kind": "bed",
+       "label": "single bed 90x200",
+       "pts": [
+        [
+         11545,
+         3603
+        ],
+        [
+         12445,
+         3603
+        ],
+        [
+         12445,
+         5603
+        ],
+        [
+         11545,
+         5603
+        ]
+       ]
+      },
+      {
+       "kind": "desk",
+       "label": "desk",
+       "pts": [
+        [
+         12445,
+         5800
+        ],
+        [
+         12445,
+         6800
+        ],
+        [
+         11945,
+         6800
+        ],
+        [
+         11945,
+         5800
+        ]
+       ]
+      },
+      {
+       "kind": "chair",
+       "label": "desk chair",
+       "pts": [
+        [
+         12025,
+         6075
+        ],
+        [
+         12025,
+         6525
+        ],
+        [
+         11575,
+         6525
+        ],
+        [
+         11575,
+         6075
+        ]
+       ]
+      },
+      {
+       "kind": "wardrobe",
+       "label": "small wardrobe",
+       "pts": [
+        [
+         10593,
+         7900
+        ],
+        [
+         10593,
+         6900
+        ],
+        [
+         11193,
+         6900
+        ],
+        [
+         11193,
+         7900
+        ]
+       ]
+      }
+     ],
+     "gaps": [
+      "Toilet: the wall towards the hall and its 0.70 m door are assumed, not scanned. Measure the wall, the door and which way it opens."
+     ],
+     "h": "2518",
+     "hMax": 2790,
+     "hMin": 2310,
+     "how": "Measured with LiDAR (Apple RoomPlan): walls, doors and windows come straight from the scan.",
+     "idoors": [
+      {
+       "at": "686",
+       "side": "a",
+       "swing": "left",
+       "w": "721",
+       "wall": "23"
+      },
+      {
+       "at": "111",
+       "side": "a",
+       "swing": "left",
+       "w": "701",
+       "wall": "13"
+      },
+      {
+       "at": "285",
+       "side": "a",
+       "swing": "left",
+       "w": "763",
+       "wall": "5"
+      },
+      {
+       "at": "791",
+       "side": "a",
+       "swing": "left",
+       "w": "689",
+       "wall": "15"
+      },
+      {
+       "at": "2435",
+       "side": "a",
+       "swing": "left",
+       "to": "outside",
+       "w": "769",
+       "wall": "27"
+      },
+      {
+       "at": "35",
+       "side": "a",
+       "swing": "left",
+       "to": "outside",
+       "w": "617",
+       "wall": "27"
+      },
+      {
+       "at": "28",
+       "side": "a",
+       "swing": "left",
+       "w": "706",
+       "wall": "32"
+      },
+      {
+       "at": "0",
+       "leaf": "none",
+       "side": "a",
+       "swing": "left",
+       "w": "1066",
+       "wall": "33"
+      },
+      {
+       "at": "470",
+       "side": "a",
+       "src": "assumed",
+       "swing": "right",
+       "w": "700",
+       "wall": "35"
+      },
+      {
+       "at": "131",
+       "side": "b",
+       "swing": "left",
+       "w": "800",
+       "wall": "36"
+      }
+     ],
+     "iwins": [
+      {
+       "at": "2318",
+       "hh": "1683",
+       "sill": "660",
+       "w": "1155",
+       "wall": "0"
+      },
+      {
+       "at": "939",
+       "hh": "1738",
+       "sill": "649",
+       "w": "1102",
+       "wall": "1"
+      },
+      {
+       "at": "2844",
+       "hh": "1766",
+       "sill": "602",
+       "w": "1113",
+       "wall": "1"
+      },
+      {
+       "at": "569",
+       "hh": "1659",
+       "sill": "794",
+       "w": "860",
+       "wall": "7"
+      },
+      {
+       "at": "494",
+       "hh": "1665",
+       "sill": "674",
+       "w": "902",
+       "wall": "19"
+      },
+      {
+       "at": "474",
+       "hh": "1765",
+       "sill": "605",
+       "w": "1126",
+       "wall": "20"
+      }
+     ],
+     "l": "8092",
+     "level": "0",
+     "measure": [],
+     "name": "Ground floor",
+     "open": [],
+     "outline": [
+      [
+       12495,
+       8015
+      ],
+      [
+       10543,
+       8015
+      ],
+      [
+       8464,
+       8015
+      ],
+      [
+       8464,
+       4609
+      ],
+      [
+       4678,
+       4596
+      ],
+      [
+       4532,
+       4583
+      ],
+      [
+       4532,
+       6034
+      ],
+      [
+       4235,
+       6034
+      ],
+      [
+       4235,
+       6918
+      ],
+      [
+       4538,
+       7025
+      ],
+      [
+       4538,
+       8092
+      ],
+      [
+       0,
+       8092
+      ],
+      [
+       0,
+       3759
+      ],
+      [
+       4503,
+       3759
+      ],
+      [
+       4647,
+       3829
+      ],
+      [
+       4869,
+       1503
+      ],
+      [
+       7745,
+       1503
+      ],
+      [
+       8325,
+       1478
+      ],
+      [
+       9586,
+       1478
+      ],
+      [
+       11019,
+       0
+      ],
+      [
+       12497,
+       1370
+      ],
+      [
+       12495,
+       3553
+      ]
+     ],
+     "photos": [],
+     "removed": [],
+     "rooms": [
+      {
+       "d": "",
+       "name": "Living / dining room",
+       "pt": true,
+       "use": "living",
+       "w": "",
+       "x": "1665",
+       "y": "5691"
+      },
+      {
+       "d": "",
+       "name": "Hall",
+       "pt": true,
+       "use": "hall",
+       "w": "",
+       "x": "6853",
+       "y": "4098"
+      },
+      {
+       "d": "",
+       "name": "Kitchen",
+       "pt": true,
+       "use": "kitchen",
+       "w": "",
+       "x": "9531",
+       "y": "6433"
+      },
+      {
+       "d": "",
+       "name": "Bathroom",
+       "pt": true,
+       "use": "bathroom",
+       "w": "",
+       "x": "6950",
+       "y": "2450"
+      },
+      {
+       "d": "",
+       "name": "Toilet",
+       "pt": true,
+       "use": "toilet",
+       "w": "",
+       "x": "5330",
+       "y": "1960"
+      },
+      {
+       "d": "",
+       "name": "Bedroom",
+       "pt": true,
+       "use": "bedroom",
+       "w": "",
+       "x": "10589",
+       "y": "2184"
+      },
+      {
+       "d": "",
+       "name": "Bedroom 2",
+       "pt": true,
+       "use": "bedroom",
+       "w": "",
+       "x": "11300",
+       "y": "6000"
+      }
+     ],
+     "roomsMade": true,
+     "src": "scan",
+     "w": "12497",
+     "walls": [
+      {
+       "face": {
+        "nx": 0,
+        "ny": 1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "outer",
+       "len": 4538,
+       "x1": 4638,
+       "x2": -165,
+       "y1": 8257,
+       "y2": 8257
+      },
+      {
+       "face": {
+        "nx": -1,
+        "ny": 0
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "outer",
+       "len": 4333,
+       "x1": -165,
+       "x2": -165,
+       "y1": 8257,
+       "y2": 3659
+      },
+      {
+       "face": {
+        "nx": 1,
+        "ny": 0
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 1451,
+       "x1": 4632,
+       "x2": 4632,
+       "y1": 4693,
+       "y2": 6134
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": 1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 297,
+       "x1": 4632,
+       "x2": 4335,
+       "y1": 6134,
+       "y2": 6134
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": -1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 4503,
+       "x1": -165,
+       "x2": 4526,
+       "y1": 3659,
+       "y2": 3659
+      },
+      {
+       "face": {
+        "nx": -0.9954762171518369,
+        "ny": -0.09501105769892854
+       },
+       "h": 2310,
+       "joined": true,
+       "kind": "party",
+       "len": 2337,
+       "x1": 4561,
+       "x2": 4778,
+       "y1": 3676,
+       "y2": 1403
+      },
+      {
+       "face": {
+        "nx": -0.717951887004606,
+        "ny": -0.6960927294165091
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 2059,
+       "x1": 9543,
+       "x2": 11060,
+       "y1": 1378,
+       "y2": -187
+      },
+      {
+       "face": {
+        "nx": 0.6798037256187022,
+        "ny": -0.7333940923098115
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "outer",
+       "len": 2015,
+       "x1": 11060,
+       "x2": 12597,
+       "y1": -187,
+       "y2": 1238
+      },
+      {
+       "face": {
+        "nx": 1,
+        "ny": 0
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 1067,
+       "x1": 4638,
+       "x2": 4638,
+       "y1": 6955,
+       "y2": 8257
+      },
+      {
+       "face": {
+        "nx": 1,
+        "ny": 0
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 884,
+       "x1": 4335,
+       "x2": 4335,
+       "y1": 6134,
+       "y2": 6848
+      },
+      {
+       "h": 2400,
+       "joined": true,
+       "kind": "inner",
+       "len": 366,
+       "x1": 8464,
+       "x2": 8830,
+       "y1": 5078,
+       "y2": 5078
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": -1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 253,
+       "x1": 12244,
+       "x2": 12597,
+       "y1": 1270,
+       "y2": 1270
+      },
+      {
+       "face": {
+        "nx": 0.33298289377405943,
+        "ny": -0.9429328674162618
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 321,
+       "x1": 4335,
+       "x2": 4638,
+       "y1": 6848,
+       "y2": 6955
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 952,
+       "x1": 5953,
+       "x2": 6588,
+       "y1": 2595,
+       "y2": 3304
+      },
+      {
+       "face": {
+        "nx": 0.4371927068727665,
+        "ny": -0.8993678541382626
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 160,
+       "x1": 4526,
+       "x2": 4561,
+       "y1": 3659,
+       "y2": 3676
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 4170,
+       "x1": 8325,
+       "x2": 12495,
+       "y1": 3553,
+       "y2": 3553
+      },
+      {
+       "face": {
+        "nx": 0.9999995803161562,
+        "ny": 0.0009161700231939132
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 2183,
+       "x1": 12597,
+       "x2": 12595,
+       "y1": 1270,
+       "y2": 3553
+      },
+      {
+       "face": {
+        "nx": 1,
+        "ny": 0
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 4462,
+       "x1": 12595,
+       "x2": 12595,
+       "y1": 3553,
+       "y2": 8180
+      },
+      {
+       "h": 2790,
+       "joined": true,
+       "kind": "inner",
+       "len": 3401,
+       "x1": 10543,
+       "x2": 10543,
+       "y1": 4614,
+       "y2": 8015
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": 1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "outer",
+       "len": 1952,
+       "x1": 12595,
+       "x2": 10543,
+       "y1": 8180,
+       "y2": 8180
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": 1
+       },
+       "h": 2400,
+       "joined": true,
+       "kind": "outer",
+       "len": 2079,
+       "x1": 10543,
+       "x2": 8364,
+       "y1": 8180,
+       "y2": 8180
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 1168,
+       "x1": 6588,
+       "x2": 7745,
+       "y1": 3304,
+       "y2": 3463
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 587,
+       "x1": 7745,
+       "x2": 8325,
+       "y1": 3463,
+       "y2": 3553
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 2075,
+       "x1": 8325,
+       "x2": 8325,
+       "y1": 1478,
+       "y2": 3553
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": -1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 1261,
+       "x1": 8325,
+       "x2": 9543,
+       "y1": 1378,
+       "y2": 1378
+      },
+      {
+       "face": {
+        "nx": -0.0886902079739272,
+        "ny": 0.9960592587841054
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 147,
+       "x1": 4669,
+       "x2": 4632,
+       "y1": 4696,
+       "y2": 4693
+      },
+      {
+       "face": {
+        "nx": -0.04306346287951577,
+        "ny": -0.9990723388047659
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 581,
+       "x1": 7741,
+       "x2": 8321,
+       "y1": 1403,
+       "y2": 1378
+      },
+      {
+       "face": {
+        "nx": -0.003433682874700625,
+        "ny": 0.999994104893582
+       },
+       "h": 2400,
+       "joined": true,
+       "kind": "party",
+       "len": 3786,
+       "x1": 8364,
+       "x2": 4678,
+       "y1": 4709,
+       "y2": 4696
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 1960,
+       "x1": 7745,
+       "x2": 7745,
+       "y1": 3463,
+       "y2": 1503
+      },
+      {
+       "h": 2400,
+       "joined": true,
+       "kind": "inner",
+       "len": 644,
+       "x1": 9108,
+       "x2": 8464,
+       "y1": 4609,
+       "y2": 4609
+      },
+      {
+       "face": {
+        "nx": -1,
+        "ny": 0
+       },
+       "h": 2400,
+       "joined": true,
+       "kind": "party",
+       "len": 3406,
+       "x1": 8364,
+       "x2": 8364,
+       "y1": 8180,
+       "y2": 4709
+      },
+      {
+       "h": 2518,
+       "joined": true,
+       "kind": "inner",
+       "len": 1092,
+       "x1": 5953,
+       "x2": 5953,
+       "y1": 1503,
+       "y2": 2595
+      },
+      {
+       "h": 2400,
+       "joined": true,
+       "kind": "inner",
+       "len": 855,
+       "x1": 4678,
+       "x2": 4503,
+       "y1": 4596,
+       "y2": 3759
+      },
+      {
+       "h": 2400,
+       "joined": true,
+       "kind": "inner",
+       "len": 1734,
+       "x1": 8809,
+       "x2": 10543,
+       "y1": 4614,
+       "y2": 4614
+      },
+      {
+       "face": {
+        "nx": 0,
+        "ny": -1
+       },
+       "h": 2518,
+       "joined": true,
+       "kind": "party",
+       "len": 2876,
+       "x1": 4778,
+       "x2": 7745,
+       "y1": 1403,
+       "y2": 1403
+      },
+      {
+       "kind": "inner",
+       "src": "assumed",
+       "x1": 4676,
+       "x2": 5953,
+       "y1": 2473,
+       "y2": 2595
+      },
+      {
+       "isNew": true,
+       "kind": "inner",
+       "x1": 10543,
+       "x2": 10543,
+       "y1": 3553,
+       "y2": 4614
+      }
+     ]
+    },
+    "from": "1st floor",
+    "guide": [
+     "Bedroom 2: the widest free circle is 1.92 m; aim for 2.10 m."
+    ],
+    "idea": "One short new wall with an 800 mm door closes off the former storage room as a compact second bedroom with its own window, while the hall still reaches the main bedroom and the kitchen. The old storage wardrobe moves to the free north wall of the main bedroom, so no storage is lost.",
+    "notes": [
+     "Design proposal on the measured shell.",
+     "Orange walls are new; red dashed walls are removed.",
+     "Structural engineer to confirm every wall change."
+    ],
+    "open": 6,
+    "problems": [],
+    "title": "Storage Becomes Second Bedroom"
+   }
+  ],
+  "pview": null,
+  "rooms": [
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [
+     {
+      "at": "110",
+      "w": "706",
+      "wall": "E"
+     }
+    ],
+    "elec": [
+     {
+      "grp": "1",
+      "id": "vsmi6f",
+      "note": "Above the table",
+      "type": "light",
+      "x": "722",
+      "y": "1122",
+      "z": "0"
+     },
+     {
+      "grp": "1",
+      "id": "5cg99d",
+      "note": "",
+      "type": "light",
+      "x": "2772",
+      "y": "2722",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "htn52z",
+      "note": "",
+      "type": "switch",
+      "x": "4413",
+      "y": "13",
+      "z": "1050"
+     },
+     {
+      "grp": "1",
+      "id": "lt50zz",
+      "note": "Next to the sofa",
+      "type": "double",
+      "x": "4113",
+      "y": "4338",
+      "z": "300"
+     },
+     {
+      "grp": "1",
+      "id": "07mbbx",
+      "note": "TV",
+      "type": "double",
+      "x": "2463",
+      "y": "13",
+      "z": "300"
+     },
+     {
+      "grp": "1",
+      "id": "opg3w2",
+      "note": "TV",
+      "type": "double",
+      "x": "2838",
+      "y": "13",
+      "z": "300"
+     },
+     {
+      "grp": "",
+      "id": "lam3j4",
+      "note": "",
+      "type": "data",
+      "x": "3213",
+      "y": "13",
+      "z": "300"
+     },
+     {
+      "grp": "",
+      "id": "nzm2b0",
+      "note": "",
+      "type": "tv",
+      "x": "2088",
+      "y": "13",
+      "z": "300"
+     },
+     {
+      "grp": "1",
+      "id": "tqol9b",
+      "note": "",
+      "type": "double",
+      "x": "13",
+      "y": "3438",
+      "z": "300"
+     },
+     {
+      "grp": "",
+      "id": "v9w0pl",
+      "note": "",
+      "type": "thermo",
+      "x": "3963",
+      "y": "13",
+      "z": "1500"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 19.4 m². Sizes are rounded to 10 mm.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "1168",
+      "h": "",
+      "kind": "sofa",
+      "label": "sofa",
+      "w": "2772",
+      "x": "0",
+      "y": "0"
+     },
+     {
+      "d": "1149",
+      "h": "",
+      "kind": "table",
+      "label": "table",
+      "w": "1088",
+      "x": "2523",
+      "y": "2765"
+     },
+     {
+      "d": "494",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "1072",
+      "x": "541",
+      "y": "3781"
+     },
+     {
+      "d": "495",
+      "h": "",
+      "kind": "chair",
+      "label": "chair",
+      "w": "560",
+      "x": "3247",
+      "y": "3092"
+     },
+     {
+      "d": "495",
+      "h": "",
+      "kind": "chair",
+      "label": "chair",
+      "w": "560",
+      "x": "2327",
+      "y": "3092"
+     },
+     {
+      "d": "986",
+      "h": "",
+      "kind": "sofa",
+      "label": "sofa",
+      "w": "1128",
+      "x": "0",
+      "y": "1196"
+     }
+    ],
+    "fxDone": true,
+    "h": "2520",
+    "heat": "Radiators",
+    "heatW": "1350",
+    "hv": [
+     {
+      "a": 90,
+      "b": 3,
+      "id": "iwov2d",
+      "type": "radiator",
+      "w": "1500",
+      "x": "50",
+      "y": "2350"
+     },
+     {
+      "a": 180,
+      "id": "n6exwd",
+      "type": "grille",
+      "w": "750",
+      "x": "1743",
+      "y": "4332"
+     },
+     {
+      "a": -90,
+      "id": "pou4fz",
+      "type": "grille",
+      "w": "750",
+      "x": "0",
+      "y": "3007"
+     },
+     {
+      "a": -90,
+      "id": "5l2cfj",
+      "type": "grille",
+      "w": "750",
+      "x": "0",
+      "y": "1097"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 2,
+      "brand": "Bolia",
+      "d": "920",
+      "h": "780",
+      "id": "yerzmg",
+      "kind": "sofa",
+      "label": "Sofa",
+      "price": "1644",
+      "product": "Scandinavia 3-seater, Nantes Sand",
+      "qty": "1",
+      "shop": "Bolia",
+      "size": "236 × 92 × 78 cm",
+      "sw": "2360",
+      "url": "https://www.bolia.com/nl-nl/producten/01-402-03_00452/",
+      "ver": true,
+      "w": "2360",
+      "x": "1600",
+      "y": "3420"
+     },
+     {
+      "b": 2,
+      "d": "600",
+      "g": "yerzmg",
+      "h": "270",
+      "id": "6iujlf",
+      "kind": "table",
+      "label": "Coffee table",
+      "qty": "1",
+      "w": "1030",
+      "x": "2265",
+      "y": "2440"
+     },
+     {
+      "b": 2,
+      "d": "1700",
+      "g": "yerzmg",
+      "h": "10",
+      "id": "4l9ivc",
+      "kind": "rug",
+      "label": "Rug",
+      "qty": "1",
+      "w": "2400",
+      "x": "1580",
+      "y": "1970"
+     },
+     {
+      "b": 0,
+      "d": "380",
+      "h": "420",
+      "id": "mfu35e",
+      "kind": "tv",
+      "label": "Low TV cabinet",
+      "qty": "1",
+      "w": "1620",
+      "x": "1800",
+      "y": "0"
+     },
+     {
+      "b": 0,
+      "d": "800",
+      "h": "760",
+      "id": "zxfz9k",
+      "kind": "table",
+      "label": "Dining table",
+      "qty": "1",
+      "w": "1400",
+      "x": "0",
+      "y": "700"
+     },
+     {
+      "b": 2,
+      "d": "500",
+      "g": "zxfz9k",
+      "h": "760",
+      "id": "szwvot",
+      "kind": "chair",
+      "label": "Chair",
+      "qty": "1",
+      "w": "530",
+      "x": "85",
+      "y": "1330"
+     },
+     {
+      "b": 0,
+      "d": "500",
+      "g": "zxfz9k",
+      "h": "760",
+      "id": "t8hh1i",
+      "kind": "chair",
+      "label": "Chair",
+      "qty": "1",
+      "w": "530",
+      "x": "85",
+      "y": "370"
+     },
+     {
+      "b": 2,
+      "d": "500",
+      "g": "zxfz9k",
+      "h": "760",
+      "id": "wb3ph9",
+      "kind": "chair",
+      "label": "Chair",
+      "qty": "1",
+      "w": "530",
+      "x": "785",
+      "y": "1330"
+     },
+     {
+      "b": 0,
+      "d": "500",
+      "g": "zxfz9k",
+      "h": "760",
+      "id": "2h5082",
+      "kind": "chair",
+      "label": "Chair",
+      "qty": "1",
+      "w": "530",
+      "x": "785",
+      "y": "370"
+     },
+     {
+      "b": 3,
+      "brand": "Bolia",
+      "d": "865",
+      "h": "737",
+      "id": "cmvhk6",
+      "kind": "chair",
+      "label": "Armchair",
+      "price": "979",
+      "product": "Dover armchair, light grey-beige",
+      "qty": "1",
+      "shop": "Bolia",
+      "size": "86.5 × 90.5 × 73.5 cm",
+      "sw": "650",
+      "url": "https://www.bolia.com/nl-nl/producten/02-028-01_00257/",
+      "ver": true,
+      "w": "905",
+      "x": "898",
+      "y": "2093"
+     },
+     {
+      "b": 1,
+      "d": "150",
+      "h": "1170",
+      "id": "wei1ww",
+      "kind": "lamp",
+      "label": "Floor lamp",
+      "qty": "1",
+      "w": "150",
+      "x": "4390",
+      "y": "3250"
+     },
+     {
+      "b": 3,
+      "d": "400",
+      "h": "1690",
+      "id": "c79idp",
+      "kind": "plant",
+      "label": "Olive tree",
+      "qty": "1",
+      "w": "400",
+      "x": "0",
+      "y": "3940"
+     }
+    ],
+    "l": "4340",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, lime plaster, warm white, washable matt",
+      "where": "walls and ceiling"
+     },
+     {
+      "name": "Pale oak, wide boards",
+      "where": "floor"
+     },
+     {
+      "name": "Ivory bouclé",
+      "where": "sofa and curtains"
+     },
+     {
+      "name": "Natural oak",
+      "where": "tables and shelves"
+     },
+     {
+      "name": "Undyed wool",
+      "where": "rug"
+     },
+     {
+      "name": "Aged bronze",
+      "where": "lamps and handles"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 6,
+    "name": "Living / dining room",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#e9e2d5",
+      "name": "Lime plaster, warm white"
+     },
+     {
+      "hex": "#d3b996",
+      "name": "Pale oak, wide boards"
+     },
+     {
+      "hex": "#c39d70",
+      "name": "Natural oak"
+     },
+     {
+      "hex": "#e6ddcd",
+      "name": "Ivory bouclé"
+     },
+     {
+      "hex": "#e2d9ca",
+      "name": "Lime white, matt"
+     },
+     {
+      "hex": "#b08567",
+      "name": "Clay"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "1st floor|Living / dining room",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 19.4 m². Sizes are rounded to 10 mm.",
+    "turn": 0,
+    "use": "living",
+    "v3e": false,
+    "v3p": false,
+    "w": "4540",
+    "windows": [
+     {
+      "at": "2220",
+      "hh": "1683",
+      "sill": "660",
+      "w": "1155",
+      "wall": "S"
+     },
+     {
+      "at": "782",
+      "hh": "1738",
+      "sill": "649",
+      "w": "1102",
+      "wall": "W"
+     },
+     {
+      "at": "2687",
+      "hh": "1766",
+      "sill": "602",
+      "w": "1113",
+      "wall": "W"
+     }
+    ],
+    "wkind": {
+     "E": "party",
+     "N": "party",
+     "S": "facade",
+     "W": "facade"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [
+     {
+      "at": "615",
+      "w": "721",
+      "wall": "W"
+     },
+     {
+      "at": "2695",
+      "w": "689",
+      "wall": "S"
+     }
+    ],
+    "elec": [
+     {
+      "grp": "2",
+      "id": "z3gs1g",
+      "note": "",
+      "type": "light",
+      "x": "2522",
+      "y": "1922",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "abwy9h",
+      "note": "",
+      "type": "switch",
+      "x": "1563",
+      "y": "2988",
+      "z": "1050"
+     },
+     {
+      "grp": "2",
+      "id": "9h7bmu",
+      "note": "Bedside",
+      "type": "double",
+      "x": "3788",
+      "y": "2988",
+      "z": "500"
+     },
+     {
+      "grp": "2",
+      "id": "lkf8xd",
+      "note": "Bedside",
+      "type": "double",
+      "x": "1938",
+      "y": "2988",
+      "z": "500"
+     },
+     {
+      "grp": "2",
+      "id": "nb3ek4",
+      "note": "",
+      "type": "double",
+      "x": "3163",
+      "y": "13",
+      "z": "300"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 10.5 m². This room is not a true rectangle, so it is drawn as a straight 4120 × 3000 mm box; part of that box lies outside the room. Check the floor plan before placing furniture.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "422",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "456",
+      "x": "3626",
+      "y": "2578"
+     },
+     {
+      "d": "1582",
+      "h": "",
+      "kind": "bed",
+      "label": "bed",
+      "w": "1994",
+      "x": "2123",
+      "y": "1055"
+     },
+     {
+      "d": "642",
+      "h": "",
+      "kind": "chair",
+      "label": "chair",
+      "w": "633",
+      "x": "2088",
+      "y": "178"
+     },
+     {
+      "d": "500",
+      "h": "",
+      "kind": "chair",
+      "label": "chair",
+      "w": "598",
+      "x": "2662",
+      "y": "0"
+     }
+    ],
+    "fxDone": true,
+    "h": "2520",
+    "heat": "Radiators",
+    "heatW": "600",
+    "hv": [
+     {
+      "a": 90,
+      "b": 1,
+      "id": "ufbq1j",
+      "type": "radiator",
+      "w": "700",
+      "x": "4070",
+      "y": "1300"
+     },
+     {
+      "a": 43,
+      "id": "aqeohk",
+      "type": "grille",
+      "w": "860",
+      "x": "3300",
+      "y": "113"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 2,
+      "d": "2100",
+      "h": "970",
+      "id": "6i5iko",
+      "kind": "bed",
+      "label": "Double bed",
+      "qty": "1",
+      "w": "1700",
+      "x": "1850",
+      "y": "900"
+     },
+     {
+      "b": 2,
+      "d": "350",
+      "g": "6i5iko",
+      "h": "520",
+      "id": "7al2xz",
+      "kind": "cabinet",
+      "label": "Bedside table",
+      "qty": "1",
+      "w": "550",
+      "x": "3570",
+      "y": "2650"
+     },
+     {
+      "b": 0,
+      "d": "600",
+      "h": "2500",
+      "id": "t4hsyr",
+      "kind": "wardrobe",
+      "label": "Built-in wardrobe",
+      "qty": "1",
+      "w": "1800",
+      "x": "0",
+      "y": "975"
+     },
+     {
+      "b": 0,
+      "d": "400",
+      "h": "1690",
+      "id": "8qbdwu",
+      "kind": "plant",
+      "label": "Olive tree",
+      "qty": "1",
+      "w": "400",
+      "x": "3720",
+      "y": "875"
+     }
+    ],
+    "l": "3000",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, lime plaster, warm white, washable matt",
+      "where": "walls and ceiling"
+     },
+     {
+      "name": "Pale oak, wide boards",
+      "where": "floor"
+     },
+     {
+      "name": "Ivory bouclé",
+      "where": "bedding and curtains"
+     },
+     {
+      "name": "Lime white, matt",
+      "where": "wardrobe and cabinets"
+     },
+     {
+      "name": "Aged bronze",
+      "where": "lamps and handles"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 1,
+    "name": "Bedroom",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#e9e2d5",
+      "name": "Lime plaster, warm white"
+     },
+     {
+      "hex": "#d3b996",
+      "name": "Pale oak, wide boards"
+     },
+     {
+      "hex": "#c39d70",
+      "name": "Natural oak"
+     },
+     {
+      "hex": "#e6ddcd",
+      "name": "Ivory bouclé"
+     },
+     {
+      "hex": "#e2d9ca",
+      "name": "Lime white, matt"
+     },
+     {
+      "hex": "#b08567",
+      "name": "Clay"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "1st floor|Bedroom",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 10.5 m². This room is not a true rectangle, so it is drawn as a straight 4120 × 3000 mm box; part of that box lies outside the room. Check the floor plan before placing furniture.",
+    "turn": 0,
+    "use": "bedroom",
+    "v3e": false,
+    "v3p": false,
+    "w": "4120",
+    "windows": [],
+    "wkind": {
+     "E": "party",
+     "N": "none",
+     "S": "inner",
+     "W": "inner"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [
+     {
+      "at": "1117",
+      "w": "763",
+      "wall": "W"
+     },
+     {
+      "at": "3571",
+      "w": "769",
+      "wall": "S"
+     },
+     {
+      "at": "1171",
+      "w": "617",
+      "wall": "S"
+     },
+     {
+      "at": "24",
+      "w": "706",
+      "wall": "W"
+     },
+     {
+      "at": "0",
+      "w": "1066",
+      "wall": "S"
+     },
+     {
+      "at": "482",
+      "w": "700",
+      "wall": "N"
+     }
+    ],
+    "elec": [
+     {
+      "grp": "",
+      "id": "cfmk4w",
+      "type": "meter",
+      "x": "38",
+      "y": "788",
+      "z": "1400"
+     },
+     {
+      "grp": "2",
+      "id": "yao1mt",
+      "note": "",
+      "type": "light",
+      "x": "2122",
+      "y": "1322",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "9wsv4x",
+      "note": "",
+      "type": "switch",
+      "x": "1888",
+      "y": "638",
+      "z": "1050"
+     },
+     {
+      "grp": "",
+      "id": "fipizl",
+      "note": "",
+      "type": "switch",
+      "x": "4338",
+      "y": "888",
+      "z": "1050"
+     },
+     {
+      "grp": "2",
+      "id": "h4qlwx",
+      "note": "",
+      "type": "double",
+      "x": "2088",
+      "y": "1863",
+      "z": "300"
+     },
+     {
+      "grp": "2",
+      "id": "kzupwp",
+      "note": "Escape route",
+      "type": "smoke",
+      "x": "1772",
+      "y": "1272",
+      "z": "0"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 6.6 m². This room is not a true rectangle, so it is drawn as a straight 4840 × 1880 mm box; part of that box lies outside the room. Check the floor plan before placing furniture. 2 scanned doors are not on a straight side of this box; see the floor plan.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "417",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "560",
+      "x": "2542",
+      "y": "675"
+     }
+    ],
+    "fxDone": true,
+    "h": "2400",
+    "heat": "Radiators",
+    "heatW": "300",
+    "hv": [
+     {
+      "a": 0,
+      "b": 0,
+      "id": "bzxp4t",
+      "type": "radiator",
+      "w": "400",
+      "x": "1950",
+      "y": "700"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 0,
+      "d": "300",
+      "h": "1100",
+      "id": "9catkl",
+      "kind": "cabinet",
+      "label": "Shoe cabinet",
+      "qty": "1",
+      "w": "800",
+      "x": "3200",
+      "y": "875"
+     },
+     {
+      "b": 0,
+      "d": "35",
+      "h": "1700",
+      "id": "nahdtn",
+      "kind": "mirror",
+      "label": "Mirror",
+      "qty": "1",
+      "w": "600",
+      "x": "2250",
+      "y": "750"
+     }
+    ],
+    "l": "1880",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, lime plaster, warm white, washable matt",
+      "where": "walls and ceiling"
+     },
+     {
+      "name": "Pale oak, wide boards",
+      "where": "floor"
+     },
+     {
+      "name": "Lime white, matt",
+      "where": "wardrobe and cabinets"
+     },
+     {
+      "name": "Aged bronze",
+      "where": "lamps and handles"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 3,
+    "name": "Hall",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#e9e2d5",
+      "name": "Lime plaster, warm white"
+     },
+     {
+      "hex": "#d3b996",
+      "name": "Pale oak, wide boards"
+     },
+     {
+      "hex": "#c39d70",
+      "name": "Natural oak"
+     },
+     {
+      "hex": "#e6ddcd",
+      "name": "Ivory bouclé"
+     },
+     {
+      "hex": "#e2d9ca",
+      "name": "Lime white, matt"
+     },
+     {
+      "hex": "#b08567",
+      "name": "Clay"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [
+     {
+      "id": "am1wdb",
+      "type": "in",
+      "x": "38",
+      "y": "788"
+     }
+    ],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "1st floor|Hall",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 6.6 m². This room is not a true rectangle, so it is drawn as a straight 4840 × 1880 mm box; part of that box lies outside the room. Check the floor plan before placing furniture. 2 scanned doors are not on a straight side of this box; see the floor plan.",
+    "turn": 0,
+    "use": "hall",
+    "v3e": false,
+    "v3p": false,
+    "w": "4840",
+    "windows": [],
+    "wkind": {
+     "E": "inner",
+     "N": "inner",
+     "S": "party",
+     "W": "party"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [
+     {
+      "at": "349",
+      "w": "1066",
+      "wall": "N"
+     }
+    ],
+    "elec": [
+     {
+      "grp": "1",
+      "id": "5kd3du",
+      "note": "",
+      "type": "light",
+      "x": "1022",
+      "y": "1722",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "clemke",
+      "note": "",
+      "type": "switch",
+      "x": "1538",
+      "y": "13",
+      "z": "1050"
+     },
+     {
+      "grp": "4",
+      "id": "qe1cn6",
+      "note": "Hob",
+      "type": "cooker",
+      "x": "238",
+      "y": "3338",
+      "z": "300"
+     },
+     {
+      "grp": "1",
+      "id": "felt1a",
+      "note": "Cooker hood",
+      "type": "socket",
+      "x": "13",
+      "y": "2813",
+      "z": "2100"
+     },
+     {
+      "grp": "5",
+      "id": "20nmjr",
+      "note": "Washing machine",
+      "type": "appliance",
+      "x": "2038",
+      "y": "1088",
+      "z": "900"
+     },
+     {
+      "grp": "6",
+      "id": "w5jnxg",
+      "note": "Dishwasher",
+      "type": "appliance",
+      "x": "2038",
+      "y": "2113",
+      "z": "500"
+     },
+     {
+      "grp": "3",
+      "id": "my55ct",
+      "note": "Worktop",
+      "type": "double",
+      "wt": 1,
+      "x": "13",
+      "y": "2138",
+      "z": "1200"
+     },
+     {
+      "grp": "3",
+      "id": "g19tuq",
+      "note": "Worktop",
+      "type": "double",
+      "wt": 1,
+      "x": "13",
+      "y": "1763",
+      "z": "1200"
+     },
+     {
+      "grp": "3",
+      "id": "mwg2oy",
+      "note": "Worktop",
+      "type": "double",
+      "wt": 1,
+      "x": "2038",
+      "y": "1488",
+      "z": "1200"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 6.8 m². Sizes are rounded to 10 mm.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "579",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "577",
+      "x": "1463",
+      "y": "130"
+     },
+     {
+      "d": "436",
+      "h": "",
+      "kind": "kitchen",
+      "label": "hob",
+      "w": "492",
+      "x": "4",
+      "y": "2919"
+     },
+     {
+      "d": "610",
+      "h": "",
+      "kind": "washer",
+      "label": "washer",
+      "w": "582",
+      "x": "1458",
+      "y": "777"
+     },
+     {
+      "d": "2227",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "580",
+      "x": "4",
+      "y": "1018"
+     },
+     {
+      "d": "911",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "645",
+      "x": "1395",
+      "y": "1031"
+     },
+     {
+      "d": "1978",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "388",
+      "x": "4",
+      "y": "968"
+     }
+    ],
+    "fxDone": true,
+    "h": "2400",
+    "heat": "Radiators",
+    "heatW": "450",
+    "hv": [
+     {
+      "a": 0,
+      "b": 2,
+      "id": "8eqgl6",
+      "type": "radiator",
+      "w": "500",
+      "x": "900",
+      "y": "3285"
+     },
+     {
+      "id": "ljpg0c",
+      "type": "extract",
+      "x": "250",
+      "y": "3100"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 1,
+      "d": "579",
+      "fx": true,
+      "h": "900",
+      "id": "8a0zlh",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "577",
+      "x": "1463",
+      "y": "130"
+     },
+     {
+      "b": 2,
+      "d": "436",
+      "fx": true,
+      "h": "900",
+      "id": "b7712s",
+      "kind": "kitchen",
+      "label": "hob",
+      "qty": "1",
+      "w": "492",
+      "x": "4",
+      "y": "2894"
+     },
+     {
+      "b": 1,
+      "d": "610",
+      "fx": true,
+      "h": "850",
+      "id": "wbvvlg",
+      "kind": "washer",
+      "label": "washer",
+      "qty": "1",
+      "w": "582",
+      "x": "1458",
+      "y": "777"
+     },
+     {
+      "b": 3,
+      "d": "2227",
+      "fx": true,
+      "h": "900",
+      "id": "4tbdb3",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "580",
+      "x": "4",
+      "y": "1018"
+     },
+     {
+      "b": 1,
+      "d": "911",
+      "fx": true,
+      "h": "900",
+      "id": "sczl7p",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "645",
+      "x": "1395",
+      "y": "1031"
+     },
+     {
+      "b": 3,
+      "d": "1978",
+      "fx": true,
+      "h": "900",
+      "id": "fi9lmw",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "388",
+      "x": "4",
+      "y": "968"
+     }
+    ],
+    "l": "3360",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, lime plaster, warm white, washable matt",
+      "where": "walls and ceiling"
+     },
+     {
+      "name": "Pale oak, wide boards",
+      "where": "floor"
+     },
+     {
+      "name": "Lime white, matt fronts",
+      "where": "kitchen cabinets"
+     },
+     {
+      "name": "Sand limestone",
+      "where": "wall behind the worktop"
+     },
+     {
+      "name": "Natural oak",
+      "where": "worktop or shelves"
+     },
+     {
+      "name": "Aged bronze",
+      "where": "lamps and handles"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 1,
+    "name": "Kitchen",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#e9e2d5",
+      "name": "Lime plaster, warm white"
+     },
+     {
+      "hex": "#d3b996",
+      "name": "Pale oak, wide boards"
+     },
+     {
+      "hex": "#c39d70",
+      "name": "Natural oak"
+     },
+     {
+      "hex": "#e6ddcd",
+      "name": "Ivory bouclé"
+     },
+     {
+      "hex": "#e2d9ca",
+      "name": "Lime white, matt"
+     },
+     {
+      "hex": "#b08567",
+      "name": "Clay"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [
+     {
+      "gs": 1,
+      "id": "6w5llj",
+      "type": "sink",
+      "x": "2038",
+      "y": "1738"
+     },
+     {
+      "id": "xsvcks",
+      "type": "dish",
+      "x": "2038",
+      "y": "2113"
+     },
+     {
+      "id": "jfqtjd",
+      "type": "stack",
+      "x": "2038",
+      "y": "1088"
+     }
+    ],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "1st floor|Kitchen",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 6.8 m². Sizes are rounded to 10 mm.",
+    "turn": 0,
+    "use": "kitchen",
+    "v3e": false,
+    "v3p": false,
+    "w": "2040",
+    "windows": [
+     {
+      "at": "431",
+      "hh": "1765",
+      "sill": "605",
+      "w": "1126",
+      "wall": "S"
+     }
+    ],
+    "wkind": {
+     "E": "inner",
+     "N": "inner",
+     "S": "facade",
+     "W": "party"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [],
+    "elec": [
+     {
+      "grp": "1",
+      "id": "04gad4",
+      "note": "",
+      "type": "light",
+      "x": "922",
+      "y": "822",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "hiaxdf",
+      "note": "",
+      "type": "switch",
+      "x": "588",
+      "y": "1763",
+      "z": "1050"
+     },
+     {
+      "grp": "1",
+      "id": "86q1yr",
+      "note": "Above the mirror",
+      "type": "wall",
+      "x": "488",
+      "y": "13",
+      "z": "1900"
+     },
+     {
+      "grp": "1",
+      "id": "ntdyka",
+      "note": "Next to the basin",
+      "type": "socket",
+      "x": "13",
+      "y": "388",
+      "z": "1100"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 2.9 m². Sizes are rounded to 10 mm. 1 scanned door is not on a straight side of this box; see the floor plan.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "400",
+      "h": "",
+      "kind": "basin",
+      "label": "sink",
+      "w": "525",
+      "x": "213",
+      "y": "122"
+     },
+     {
+      "d": "475",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "648",
+      "x": "181",
+      "y": "80"
+     }
+    ],
+    "fxDone": true,
+    "h": "2520",
+    "heat": "Radiators",
+    "heatW": "300",
+    "hv": [
+     {
+      "a": 90,
+      "b": 1,
+      "id": "quf3sx",
+      "type": "radiator",
+      "w": "500",
+      "x": "1625",
+      "y": "1200"
+     },
+     {
+      "id": "tyj28w",
+      "type": "extract",
+      "x": "1300",
+      "y": "450"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 0,
+      "d": "400",
+      "fx": true,
+      "h": "850",
+      "id": "m3tupa",
+      "kind": "basin",
+      "label": "Washbasin",
+      "qty": "1",
+      "w": "525",
+      "x": "213",
+      "y": "122"
+     },
+     {
+      "b": 0,
+      "d": "475",
+      "fx": true,
+      "h": "900",
+      "id": "758pcy",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "qty": "1",
+      "w": "648",
+      "x": "181",
+      "y": "80"
+     },
+     {
+      "b": 0,
+      "d": "800",
+      "h": "2000",
+      "id": "ivc5q4",
+      "kind": "shower",
+      "label": "Shower",
+      "qty": "1",
+      "sug": true,
+      "w": "800",
+      "x": "900",
+      "y": "50"
+     }
+    ],
+    "l": "1860",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, lime plaster, warm white, washable matt",
+      "where": "ceiling and dry walls"
+     },
+     {
+      "name": "Sand limestone",
+      "where": "floor and wet walls"
+     },
+     {
+      "name": "Aged bronze fittings",
+      "where": "taps, handles and hooks"
+     },
+     {
+      "name": "Lime white, matt cabinet",
+      "where": "vanity"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 1,
+    "name": "Bathroom",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#e9e2d5",
+      "name": "Lime plaster, warm white"
+     },
+     {
+      "hex": "#d2c5ae",
+      "name": "Sand limestone"
+     },
+     {
+      "hex": "#e2d9ca",
+      "name": "Lime white, matt"
+     },
+     {
+      "hex": "#b08567",
+      "name": "Clay"
+     },
+     {
+      "hex": "#6d5842",
+      "name": "Aged bronze"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "1st floor|Bathroom",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 2.9 m². Sizes are rounded to 10 mm. 1 scanned door is not on a straight side of this box; see the floor plan.",
+    "turn": 0,
+    "use": "bathroom",
+    "v3e": false,
+    "v3p": false,
+    "w": "1700",
+    "windows": [],
+    "wkind": {
+     "E": "inner",
+     "N": "party",
+     "S": "inner",
+     "W": "inner"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [
+     {
+      "at": "0",
+      "w": "689",
+      "wall": "N"
+     }
+    ],
+    "elec": [
+     {
+      "grp": "2",
+      "id": "736n16",
+      "note": "",
+      "type": "light",
+      "x": "922",
+      "y": "2222",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "11qo75",
+      "note": "",
+      "type": "switch",
+      "x": "13",
+      "y": "13",
+      "z": "1050"
+     },
+     {
+      "grp": "2",
+      "id": "s32uht",
+      "note": "",
+      "type": "double",
+      "x": "13",
+      "y": "2188",
+      "z": "300"
+     },
+     {
+      "grp": "2",
+      "id": "nmozou",
+      "note": "Boiler",
+      "type": "appliance",
+      "x": "488",
+      "y": "13",
+      "z": "1500"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 9.5 m². Sizes are rounded to 10 mm. 1 scanned door is not on a straight side of this box; see the floor plan.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "1010",
+      "h": "",
+      "kind": "cabinet",
+      "label": "cabinet",
+      "w": "606",
+      "x": "1289",
+      "y": "395"
+     }
+    ],
+    "fxDone": true,
+    "h": "2520",
+    "heat": "Radiators",
+    "heatW": "",
+    "hv": [],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 0,
+      "d": "340",
+      "h": "1850",
+      "id": "650ktz",
+      "kind": "shelf",
+      "label": "Storage shelf",
+      "qty": "1",
+      "w": "900",
+      "x": "1000",
+      "y": "0"
+     },
+     {
+      "b": 3,
+      "d": "900",
+      "h": "1530",
+      "id": "r1ina3",
+      "kind": "cabinet",
+      "label": "Storage cabinet",
+      "qty": "1",
+      "w": "380",
+      "x": "0",
+      "y": "3500"
+     }
+    ],
+    "l": "4420",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, lime plaster, warm white, washable matt",
+      "where": "walls and ceiling"
+     },
+     {
+      "name": "Pale oak, wide boards",
+      "where": "floor"
+     },
+     {
+      "name": "Natural oak",
+      "where": "tables and shelves"
+     },
+     {
+      "name": "Lime white, matt",
+      "where": "wardrobe and cabinets"
+     },
+     {
+      "name": "Aged bronze",
+      "where": "lamps and handles"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 6,
+    "name": "Storage",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#e9e2d5",
+      "name": "Lime plaster, warm white"
+     },
+     {
+      "hex": "#d3b996",
+      "name": "Pale oak, wide boards"
+     },
+     {
+      "hex": "#c39d70",
+      "name": "Natural oak"
+     },
+     {
+      "hex": "#e6ddcd",
+      "name": "Ivory bouclé"
+     },
+     {
+      "hex": "#e2d9ca",
+      "name": "Lime white, matt"
+     },
+     {
+      "hex": "#b08567",
+      "name": "Clay"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [
+     {
+      "id": "79r42b",
+      "type": "boiler",
+      "x": "13",
+      "y": "13"
+     }
+    ],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "1st floor|Storage",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 9.5 m². Sizes are rounded to 10 mm. 1 scanned door is not on a straight side of this box; see the floor plan.",
+    "turn": 0,
+    "use": "utility",
+    "v3e": false,
+    "v3p": false,
+    "w": "1900",
+    "windows": [
+     {
+      "at": "399",
+      "hh": "1665",
+      "sill": "674",
+      "w": "902",
+      "wall": "S"
+     }
+    ],
+    "wkind": {
+     "E": "party",
+     "N": "inner",
+     "S": "facade",
+     "W": "inner"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   },
+   {
+    "approved": false,
+    "approvedOn": "",
+    "brief": "",
+    "checks": [],
+    "demo": "",
+    "doors": [
+     {
+      "at": "40",
+      "w": "700",
+      "wall": "S"
+     }
+    ],
+    "elec": [
+     {
+      "grp": "2",
+      "id": "rl4p84",
+      "note": "",
+      "type": "light",
+      "x": "622",
+      "y": "522",
+      "z": "0"
+     },
+     {
+      "grp": "",
+      "id": "2ucbym",
+      "note": "",
+      "type": "switch",
+      "x": "263",
+      "y": "988",
+      "z": "1050"
+     }
+    ],
+    "elecNotes": "",
+    "est": "From the scan: real floor area 1.1 m². Sizes are rounded to 10 mm. 1 scanned door is not on a straight side of this box; see the floor plan.",
+    "ewall": "N",
+    "exist": [
+     {
+      "d": "438",
+      "h": "",
+      "kind": "basin",
+      "label": "sink",
+      "w": "418",
+      "x": "652",
+      "y": "95"
+     },
+     {
+      "d": "418",
+      "h": "",
+      "kind": "wc",
+      "label": "toilet",
+      "w": "658",
+      "x": "57",
+      "y": "426"
+     }
+    ],
+    "fxDone": true,
+    "h": "2520",
+    "heat": "Radiators",
+    "heatW": "",
+    "hv": [
+     {
+      "id": "yf2lkn",
+      "type": "extract",
+      "x": "400",
+      "y": "650"
+     }
+    ],
+    "hvNotes": "",
+    "items": [
+     {
+      "b": 0,
+      "d": "438",
+      "fx": true,
+      "h": "850",
+      "id": "gophiw",
+      "kind": "basin",
+      "label": "Washbasin",
+      "qty": "1",
+      "w": "418",
+      "x": "627",
+      "y": "95"
+     },
+     {
+      "b": 3,
+      "d": "418",
+      "fx": true,
+      "h": "800",
+      "id": "bgsy16",
+      "kind": "wc",
+      "label": "toilet",
+      "qty": "1",
+      "w": "658",
+      "x": "57",
+      "y": "426"
+     }
+    ],
+    "l": "1020",
+    "leftOut": [],
+    "materials": [
+     {
+      "name": "Wall paint, lime plaster, warm white, washable matt",
+      "where": "ceiling and dry walls"
+     },
+     {
+      "name": "Sand limestone",
+      "where": "floor and wet walls"
+     },
+     {
+      "name": "Aged bronze fittings",
+      "where": "taps, handles and hooks"
+     },
+     {
+      "name": "Lime white, matt cabinet",
+      "where": "vanity"
+     }
+    ],
+    "measured": true,
+    "mini": true,
+    "nLay": 1,
+    "name": "Toilet",
+    "noRad": "",
+    "ops": [],
+    "palOwn": false,
+    "palette": [
+     {
+      "hex": "#e9e2d5",
+      "name": "Lime plaster, warm white"
+     },
+     {
+      "hex": "#d2c5ae",
+      "name": "Sand limestone"
+     },
+     {
+      "hex": "#e2d9ca",
+      "name": "Lime white, matt"
+     },
+     {
+      "hex": "#b08567",
+      "name": "Clay"
+     },
+     {
+      "hex": "#6d5842",
+      "name": "Aged bronze"
+     }
+    ],
+    "photo": "",
+    "photos": [],
+    "pl": [
+     {
+      "id": "b6caix",
+      "type": "stack",
+      "x": "38",
+      "y": "638"
+     }
+    ],
+    "plNotes": "",
+    "place": "",
+    "principles": "",
+    "prompt": "",
+    "real": "wood",
+    "regs": [],
+    "regsNotes": "",
+    "rot": "0",
+    "scanKey": "1st floor|Toilet",
+    "specs": "",
+    "structNotes": "",
+    "survey": "From the scan: real floor area 1.1 m². Sizes are rounded to 10 mm. 1 scanned door is not on a straight side of this box; see the floor plan.",
+    "turn": 0,
+    "use": "toilet",
+    "v3e": false,
+    "v3p": false,
+    "w": "1120",
+    "windows": [],
+    "wkind": {
+     "E": "inner",
+     "N": "party",
+     "S": "inner",
+     "W": "party"
+    },
+    "wlayer": "Dimensions",
+    "wst": {
+     "E": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "N": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "S": {
+      "act": "keep",
+      "load": "unknown"
+     },
+     "W": {
+      "act": "keep",
+      "load": "unknown"
+     }
+    }
+   }
+  ],
+  "scans": [
+   {
+    "H": 2518,
+    "L": 8092,
+    "W": 12497,
+    "at": "2026-12-28",
+    "floor": "1st floor",
+    "kind": "plan",
+    "nD": 7,
+    "nW": 35,
+    "nWin": 6,
+    "name": "scan.json",
+    "walls": []
+   }
+  ],
+  "shots": {
+   "now": {}
+  },
+  "tech": {
+   "f0": {
+    "elec": {
+     "own": false,
+     "sig": "11r1bf0"
+    },
+    "hv": {
+     "own": false,
+     "sig": "11r1bf0"
+    },
+    "pl": {
+     "own": false,
+     "sig": "11r1bf0"
+    }
+   }
+  }
+ },
+ "todo": [],
+ "updated": 1798483111847,
+ "via": ""
+}
